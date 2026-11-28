@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useMotionTemplate, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
+import { motion, useInView, useMotionTemplate, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
 import { useRef } from "react";
 import { cn } from "@/lib/utils";
 
@@ -46,19 +46,24 @@ export function SpotlightCard({ children, className, tilt = true }: { children: 
 /** Wipes an image into view with a clip-path and a slow settle. */
 export function ImageReveal({ children, className, direction = "up", delay = 0 }: { children: React.ReactNode; className?: string; direction?: "up" | "left" | "right"; delay?: number }) {
   const reduce = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
+  // Observe the unclipped wrapper: a fully clipped element can fail to register as in view.
+  const inView = useInView(ref, { once: true, amount: 0.15 });
   const from = { up: "inset(100% 0 0 0)", left: "inset(0 100% 0 0)", right: "inset(0 0 0 100%)" }[direction];
+  const show = reduce || inView;
   return (
-    <motion.div
-      className={cn("relative overflow-hidden", className)}
-      initial={reduce ? false : { clipPath: from }}
-      whileInView={{ clipPath: "inset(0 0 0 0)" }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 1.2, delay, ease }}
-    >
-      <motion.div className="absolute inset-0" initial={reduce ? false : { scale: 1.25 }} whileInView={{ scale: 1 }} viewport={{ once: true, margin: "-80px" }} transition={{ duration: 1.6, delay, ease }}>
-        {children}
+    <div ref={ref} className={cn("relative overflow-hidden", className)}>
+      <motion.div
+        className="absolute inset-0"
+        initial={reduce ? false : { clipPath: from }}
+        animate={show ? { clipPath: "inset(0 0 0 0)" } : undefined}
+        transition={{ duration: 1.2, delay, ease }}
+      >
+        <motion.div className="absolute inset-0" initial={reduce ? false : { scale: 1.25 }} animate={show ? { scale: 1 } : undefined} transition={{ duration: 1.6, delay, ease }}>
+          {children}
+        </motion.div>
       </motion.div>
-    </motion.div>
+    </div>
   );
 }
 

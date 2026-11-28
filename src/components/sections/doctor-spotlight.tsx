@@ -1,29 +1,29 @@
-import { ArrowRight, GraduationCap, UserRound } from "lucide-react";
+import { ArrowRight, Award, GraduationCap, UserRound } from "lucide-react";
 import Image from "next/image";
 import { doctor, team } from "@/content/site";
 import { Reveal, RevealItem, Stagger } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { Float, ImageReveal } from "@/components/ui/fx";
 
 export function DoctorSpotlight({ showTeam = true }: { showTeam?: boolean }) {
   return (
-    <section className="py-24 lg:py-32">
+    <section className="pt-10 pb-16 lg:pt-12 lg:pb-20">
       <div className="container-x">
-        <SectionHeading align="center" title={<>Consult an Experienced Sexologist in Bangalore <span className="text-accent">for Sexual Wellness</span></>} titleClassName="lg:text-[2.9rem]! lg:leading-[1.1]!" className="mb-14 lg:mb-20" />
+        <SectionHeading align="center" title={<>Consult an Experienced Sexologist in Bangalore <span className="text-accent">for Sexual Wellness</span></>} titleClassName="mt-0! lg:text-[2.1rem]! xl:text-[2.35rem]! lg:leading-[1.15]! xl:whitespace-nowrap" className="mb-10 max-w-none lg:mb-12" />
         <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
-          <Reveal className="relative">
+          <Reveal className="relative mx-auto w-full max-w-[32rem]">
             <span aria-hidden className="absolute -top-5 -left-5 hidden size-40 rounded-xl bg-lime-100 lg:block" />
             <span aria-hidden className="absolute -right-5 -bottom-5 hidden size-40 rounded-xl bg-orange/20 lg:block" />
-            <ImageReveal className="aspect-square rounded-xl bg-mist">
-              <Image src={doctor.awardImage} alt={`${doctor.name} at an award ceremony`} fill sizes="(min-width:1024px) 40vw, 90vw" className="object-cover" />
-            </ImageReveal>
-            <Float className="absolute -bottom-6 left-6 right-6 sm:right-auto" y={6}>
-              <div className="glass flex items-center gap-4 rounded-lg p-4 shadow-lift">
-                <Image src={doctor.image} alt="" width={56} height={56} className="size-14 rounded-lg object-cover" />
-                <div><p className="font-bold">{doctor.name}</p><p className="text-sm text-muted">{doctor.role}</p></div>
+            <div className="relative flex aspect-square flex-col items-center justify-center rounded-xl bg-lime-50 p-8 ring-1 ring-lime-100">
+              <div className="relative aspect-square w-[72%] rounded-full bg-white p-2 shadow-lift">
+                <Image src={doctor.image} alt={`${doctor.name}, ${doctor.role}`} fill sizes="(min-width:1024px) 360px, 70vw" className="rounded-full object-cover p-2" />
+                <span className="absolute right-[6%] bottom-[6%] grid size-14 place-items-center rounded-full border-4 border-white bg-orange text-white shadow-soft"><Award className="size-6" /></span>
               </div>
-            </Float>
+              <div className="mt-6 text-center">
+                <p className="h-display text-2xl">{doctor.name}</p>
+                <p className="mt-1 font-semibold text-lime-700">{doctor.role}</p>
+              </div>
+            </div>
           </Reveal>
           <Reveal delay={0.1}>
             <span className="eyebrow">About the Doctor</span>

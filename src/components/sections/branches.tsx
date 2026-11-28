@@ -12,7 +12,7 @@ export function Branches({ heading = true }: { heading?: boolean }) {
   const [active, setActive] = useState(0);
   const b = site.branches[active];
   return (
-    <section className="py-24 lg:py-32">
+    <section className="py-14 lg:py-16">
       <div className="container-x">
         {heading && <SectionHeading eyebrow="Contact us" title={<>Be free, <span className="text-accent">get in touch</span></>} />}
         <Reveal className={cn("grid gap-6 lg:grid-cols-[0.9fr_1.1fr]", heading && "mt-12")}>

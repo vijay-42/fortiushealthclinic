@@ -92,7 +92,7 @@ export function CareFinder() {
   const q = step >= 2 && !done ? questions[step - 2] : null;
 
   return (
-    <section id="care-finder" className="relative overflow-hidden bg-block py-24 text-ink lg:py-32">
+    <section id="care-finder" className="relative overflow-hidden bg-block py-14 text-ink lg:py-16">
       <div className="container-x relative grid gap-14 lg:grid-cols-[0.8fr_1.2fr]">
         <div>
           <span className="eyebrow">Private self-check</span>

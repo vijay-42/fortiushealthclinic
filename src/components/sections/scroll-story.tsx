@@ -77,7 +77,7 @@ export function ScrollStory() {
       </section>
 
       {/* Mobile: stacked */}
-      <section className="py-20 lg:hidden">
+      <section className="py-14 lg:hidden">
         <div className="container-x">
           <span className="eyebrow">Why men choose Fortius</span>
           <div className="mt-8 grid gap-10">

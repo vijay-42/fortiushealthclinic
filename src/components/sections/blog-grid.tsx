@@ -9,13 +9,13 @@ import { Button } from "@/components/ui/button";
 export function BlogGrid() {
   const [lead, ...rest] = getLatestPosts(5);
   return (
-    <section className="py-24 lg:py-32">
+    <section className="py-14 lg:py-16">
       <div className="container-x">
         <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
           <SectionHeading eyebrow="Latest news" title={<>Browse our <span className="text-accent">articles</span></>} />
           <Button href="/blog" variant="outline">View all articles <ArrowRight className="size-4" /></Button>
         </div>
-        <Stagger className="mt-14 grid gap-6 lg:grid-cols-2">
+        <Stagger className="mt-10 grid gap-6 lg:grid-cols-2">
           {lead && (
             <RevealItem className="lg:row-span-2">
               <Link href={`/blog/${lead.slug}`} className="group flex h-full flex-col overflow-hidden rounded-xl bg-cream">

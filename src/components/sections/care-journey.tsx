@@ -24,11 +24,11 @@ export function CareJourney() {
   const { open } = useBooking();
 
   return (
-    <section className="relative overflow-hidden bg-cream py-24 lg:py-32">
+    <section className="relative overflow-hidden bg-cream py-14 lg:py-16">
       <div className="container-x">
         <SectionHeading align="center" eyebrow="Your visit" title={<>Four simple steps to <span className="text-accent">feeling like yourself</span></>} text="From the first call to your last follow-up, every step is private, unhurried and focused on you." />
 
-        <div ref={ref} className="relative mt-16 lg:mt-20">
+        <div ref={ref} className="relative mt-10 lg:mt-12">
           {/* track */}
           <div aria-hidden className="absolute top-8 right-[12.5%] left-[12.5%] hidden h-[3px] rounded-full bg-line lg:block">
             <motion.div style={{ scaleX: reduce ? 1 : progress }} className="h-full origin-left rounded-full bg-lime" />
@@ -66,7 +66,7 @@ export function CareJourney() {
           </ol>
         </div>
 
-        <div className="mt-14 flex justify-center">
+        <div className="mt-10 flex justify-center">
           <Button magnetic onClick={() => open()}><CalendarCheck className="size-5" /> Start with step one</Button>
         </div>
       </div>

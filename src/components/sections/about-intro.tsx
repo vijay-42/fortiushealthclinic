@@ -8,7 +8,7 @@ import { ImageReveal } from "@/components/ui/fx";
 
 export function AboutIntro() {
   return (
-    <section className="relative pt-12 pb-24 lg:pt-16 lg:pb-28">
+    <section className="relative pt-12 pb-14 lg:pt-16 lg:pb-16">
       <div className="container-x grid items-center gap-16 lg:grid-cols-2">
         <Reveal className="relative">
           <div className="grid grid-cols-5 grid-rows-6 gap-4" style={{ height: "min(38rem, 120vw)" }}>

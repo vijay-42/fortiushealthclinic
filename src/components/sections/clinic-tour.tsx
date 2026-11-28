@@ -48,7 +48,7 @@ export function ClinicTour() {
   };
 
   return (
-    <section className="overflow-hidden bg-lime-50 py-24 lg:py-32">
+    <section className="overflow-hidden bg-lime-50 pt-14 pb-12 lg:pt-16 lg:pb-14">
       <div className="container-x flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
         <SectionHeading eyebrow="Clinic tour" title={<>Step inside <span className="text-accent">before you visit</span></>} text="Knowing where you’re going makes the first visit easier. Take a quick look around our clinic." />
         <div className="flex items-center gap-3">
@@ -68,7 +68,7 @@ export function ClinicTour() {
         onPointerMove={onMove}
         onPointerUp={onUp}
         onPointerLeave={onUp}
-        className="no-scrollbar mt-12 flex cursor-grab snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-4 select-none active:cursor-grabbing"
+        className="no-scrollbar mt-10 flex cursor-grab snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-4 select-none active:cursor-grabbing"
         style={{ paddingInline: "var(--edge)", scrollPaddingInline: "var(--edge)", ["--edge" as string]: "max(1.25rem, calc((100vw - 80rem) / 2 + 2rem))" }}
       >
         {stops.map((s, i) => (
@@ -94,7 +94,7 @@ export function ClinicTour() {
         <span aria-hidden className="w-1 shrink-0" />
       </div>
 
-      <div className="container-x mt-8">
+      <div className="container-x mt-6">
         <div className="h-1 overflow-hidden rounded-full bg-ink/10">
           <motion.div style={{ scaleX: progress }} className="h-full origin-left rounded-full bg-lime" />
         </div>

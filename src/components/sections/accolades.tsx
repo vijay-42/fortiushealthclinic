@@ -8,14 +8,16 @@ import { Button } from "@/components/ui/button";
 
 export function Accolades() {
   return (
-    <section className="relative overflow-hidden py-24 lg:py-32">
-      <div className="container-x grid items-center gap-14 lg:grid-cols-[1fr_1.15fr]">
+    <section className="relative overflow-hidden pt-8 pb-14 lg:pt-10 lg:pb-16">
+      <Reveal className="container-x">
+        <span className="eyebrow"><Trophy className="size-3.5" /> {accolade.eyebrow}</span>
+        <h2 className="h-display mt-5 text-4xl leading-[1.05] sm:text-5xl lg:whitespace-nowrap lg:text-[3.4rem]">
+          Most Trusted <span className="text-accent">Sexologist</span> of the Year
+        </h2>
+      </Reveal>
+      <div className="container-x mt-8 grid items-center gap-14 lg:grid-cols-[1fr_1.15fr]">
         <Reveal>
-          <span className="eyebrow"><Trophy className="size-3.5" /> {accolade.eyebrow}</span>
-          <h2 className="h-display mt-5 text-4xl leading-[1.05] sm:text-5xl lg:text-[3.4rem]">
-            Most Trusted <span className="text-accent">Sexologist</span> of the Year
-          </h2>
-          <p className="mt-6 text-lg leading-relaxed text-muted">{accolade.text}</p>
+          <p className="text-lg leading-relaxed text-muted">{accolade.text}</p>
           <div className="mt-8 grid gap-3 sm:grid-cols-2">
             {[["Most Trusted Sexologist of the Year", "IBARC Asia International"], ["Best Sexologist", "Asia Today"]].map(([t, by]) => (
               <div key={t} className="flex items-start gap-3 rounded-lg border border-line p-4">

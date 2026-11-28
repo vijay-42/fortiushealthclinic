@@ -13,11 +13,14 @@ export function ConditionsTabs() {
   const [active, setActive] = useState(0);
   const item = conditionsShowcase.items[active];
   return (
-    <section className="py-24 lg:py-32">
+    <section className="pt-10 pb-14 lg:pt-12 lg:pb-16">
       <div className="container-x">
-        <SectionHeading align="center" eyebrow={conditionsShowcase.eyebrow} title={<>Treatment options, <span className="text-accent">tailored to you</span></>} text={conditionsShowcase.text} />
+        <div className="grid items-end gap-4 lg:grid-cols-[auto_1fr] lg:gap-14">
+          <SectionHeading eyebrow={conditionsShowcase.eyebrow} title={<>Treatment options, <span className="text-accent">tailored to you</span></>} titleClassName="lg:whitespace-nowrap" />
+          <p className="leading-relaxed text-muted lg:pb-1.5 lg:text-lg">{conditionsShowcase.text}</p>
+        </div>
 
-        <div role="tablist" aria-label="Conditions" className="no-scrollbar mx-auto mt-12 flex w-fit max-w-full gap-1 overflow-x-auto rounded-lg border border-line bg-cream p-1.5">
+        <div role="tablist" aria-label="Conditions" className="no-scrollbar mt-8 flex w-fit max-w-full gap-1 overflow-x-auto rounded-lg border border-line bg-cream p-1.5">
           {conditionsShowcase.items.map((c, i) => (
             <button
               key={c.title}
@@ -32,7 +35,7 @@ export function ConditionsTabs() {
           ))}
         </div>
 
-        <div className="mt-12 grid items-center gap-10 rounded-xl bg-cream p-5 sm:p-8 lg:grid-cols-2 lg:gap-16 lg:p-12" role="tabpanel">
+        <div className="mt-8 grid items-center gap-10 rounded-xl bg-cream p-5 sm:p-8 lg:grid-cols-2 lg:gap-16 lg:p-12" role="tabpanel">
           <div className="relative aspect-[4/3] overflow-hidden rounded-xl lg:aspect-[5/5.2]">
             <AnimatePresence mode="popLayout">
               <motion.div key={item.image} className="absolute inset-0" initial={{ opacity: 0, scale: 1.08 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}>
