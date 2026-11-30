@@ -58,10 +58,10 @@ export default function DoctorsPage() {
         crumbs={[{ label: "About", href: "/about" }, { label: "Our Doctors" }]}
       >
         <div className="flex flex-wrap gap-3">
-          <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-lime px-6 font-semibold text-white transition hover:bg-lime-700">
+          <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink transition hover:bg-orange-500">
             <CalendarCheck className="size-4" /> Book with Dr. Jameel
           </BookButton>
-          <a href={whatsappLink("Hi Fortius, I'd like an appointment with Dr. Mujahid Jameel.")} target="_blank" rel="noopener noreferrer" className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/20 px-6 font-semibold transition hover:border-lime-700 hover:text-lime-700">
+          <a href={whatsappLink("Hi Fortius, I'd like an appointment with Dr. Mujahid Jameel.")} target="_blank" rel="noopener noreferrer" className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/20 px-6 font-semibold transition hover:border-lime-700 hover:underline">
             <MessageCircle className="size-4" /> WhatsApp
           </a>
         </div>
@@ -80,7 +80,7 @@ export default function DoctorsPage() {
                 <p className="text-sm text-muted">{doctor.role}</p>
                 <p className="mt-3 flex items-start gap-2 text-sm"><GraduationCap className="mt-0.5 size-4 shrink-0 text-lime-700" /> {doctor.credentials}</p>
                 <div className="mt-5 grid gap-2">
-                  <BookButton className="flex h-11 items-center justify-center gap-2 rounded-md bg-lime-700 text-sm font-semibold text-white transition hover:bg-lime-800">
+                  <BookButton className="flex h-11 items-center justify-center gap-2 rounded-md bg-orange text-sm font-semibold text-ink transition hover:bg-orange-500">
                     <CalendarCheck className="size-4" /> Book appointment
                   </BookButton>
                   <a href={`tel:${site.phone.tel}`} className="flex h-11 items-center justify-center gap-2 rounded-md border border-line text-sm font-semibold transition hover:border-ink">
@@ -160,7 +160,7 @@ export default function DoctorsPage() {
       </section>
 
       {/* Certificates */}
-      <section className="border-y border-line bg-cream py-14">
+      <section className="border-y border-line bg-white py-14">
         <div className="container-x mb-8 flex items-end justify-between gap-4">
           <h2 className="h-display text-2xl sm:text-3xl">Certificates</h2>
           <Link href="/awards" className="text-sm font-semibold underline underline-offset-4">View all awards</Link>
@@ -198,13 +198,13 @@ export default function DoctorsPage() {
       )}
 
       {/* FAQs */}
-      <section id="faqs" className="bg-cream py-20 lg:py-28">
+      <section id="faqs" className="bg-white py-20 lg:py-28">
         <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: aboutFaqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />
         <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
           <Reveal>
             <span className="eyebrow">FAQs</span>
             <h2 className="h-display mt-5 text-3xl sm:text-4xl">Questions about consulting a sexologist</h2>
-            <BookButton className="mt-8 inline-flex h-12 items-center gap-2 rounded-md bg-lime-700 px-6 font-semibold text-white transition hover:bg-lime-800">
+            <BookButton className="mt-8 inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink transition hover:bg-orange-500">
               <CalendarCheck className="size-4" /> Book a confidential consultation
             </BookButton>
           </Reveal>

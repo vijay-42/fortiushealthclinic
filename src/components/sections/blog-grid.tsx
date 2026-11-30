@@ -23,8 +23,8 @@ export function BlogGrid() {
                   {lead.image && <Image src={lead.image.src} alt={lead.imageAlt} fill sizes="(min-width:1024px) 45vw, 90vw" className="object-cover transition duration-700 group-hover:scale-105" />}
                 </div>
                 <div className="flex flex-1 flex-col p-7 sm:p-9">
-                  <p className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">{lead.categories.slice(0, 2).join(" · ")}</p>
-                  <h3 className="h-display mt-3 text-3xl leading-tight group-hover:text-lime-800">{lead.title}</h3>
+                  <p className="text-xs font-bold tracking-[0.14em] text-ink uppercase">{lead.categories.slice(0, 2).join(" · ")}</p>
+                  <h3 className="h-display mt-3 text-3xl leading-tight group-hover:underline">{lead.title}</h3>
                   <p className="mt-4 text-muted">{lead.excerpt}</p>
                   <span className="mt-auto inline-flex items-center gap-2 pt-6 font-bold">Read article <ArrowUpRight className="size-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" /></span>
                 </div>
@@ -39,8 +39,8 @@ export function BlogGrid() {
                     {p.image && <Image src={p.image.src} alt="" fill sizes="180px" className="object-cover transition duration-700 group-hover:scale-110" />}
                   </div>
                   <div className="py-1">
-                    <p className="text-[0.7rem] font-bold tracking-[0.14em] text-lime-700 uppercase">{p.categories.slice(0, 2).join(" · ")}</p>
-                    <h3 className="mt-1.5 text-lg leading-snug font-bold group-hover:text-lime-800">{p.title}</h3>
+                    <p className="text-[0.7rem] font-bold tracking-[0.14em] text-ink uppercase">{p.categories.slice(0, 2).join(" · ")}</p>
+                    <h3 className="mt-1.5 text-lg leading-snug font-bold group-hover:underline">{p.title}</h3>
                     <p className="mt-1.5 line-clamp-2 hidden text-sm text-muted sm:block">{p.excerpt}</p>
                   </div>
                 </Link>

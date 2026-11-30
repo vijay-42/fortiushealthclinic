@@ -8,7 +8,7 @@ import { BookButton } from "@/components/interactive/booking";
 
 export function Footer() {
   return (
-    <footer className="relative mt-24 overflow-hidden bg-block text-ink">
+    <footer className="relative mt-24 overflow-hidden border-t border-line bg-white text-ink">
 
       {/* CTA band */}
       <div className="container-x relative">
@@ -17,10 +17,10 @@ export function Footer() {
             Ready to get started <span className="text-accent">with Fortius?</span>
           </h2>
           <div className="flex flex-wrap gap-3">
-            <BookButton className="inline-flex h-14 items-center gap-2 rounded-md bg-lime px-7 font-bold text-white transition hover:bg-lime-700">
+            <BookButton className="inline-flex h-14 items-center gap-2 rounded-md bg-orange px-7 font-bold text-ink transition hover:bg-orange-500">
               Book an Appointment <ArrowUpRight className="size-5" />
             </BookButton>
-            <a href={`tel:${site.phone.tel}`} className="inline-flex h-14 items-center gap-2 rounded-md border border-ink/20 px-7 font-semibold transition hover:border-lime hover:text-lime-700">
+            <a href={`tel:${site.phone.tel}`} className="inline-flex h-14 items-center gap-2 rounded-md border border-ink/20 px-7 font-semibold transition hover:border-lime hover:underline">
               <Phone className="size-4" /> {site.phone.display}
             </a>
           </div>
@@ -35,7 +35,7 @@ export function Footer() {
           <p className="mt-6 max-w-sm text-sm leading-relaxed text-muted">{site.footerBlurb}</p>
           <div className="mt-6 flex gap-2">
             {site.socials.map((s) => (
-              <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="grid size-11 place-items-center rounded-full bg-white/60 transition hover:-translate-y-0.5 hover:bg-lime hover:text-white">
+              <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="grid size-11 place-items-center rounded-full bg-block transition hover:-translate-y-0.5 hover:bg-lime hover:text-white">
                 <SocialIcon name={s.name} className="size-4" />
               </a>
             ))}
@@ -43,36 +43,36 @@ export function Footer() {
         </div>
 
         <div>
-          <h3 className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">Site Map</h3>
+          <h3 className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Site Map</h3>
           <ul className="mt-5 grid gap-3 text-ink-soft">
             {[["Home", "/"], ["About Us", "/about"], ["Our Doctors", "/doctors"], ["Treatments", "/treatments"], ["Gallery", "/gallery"], ["Awards", "/awards"], ["Testimonials", "/testimonials"], ["Contact", "/contact"]].map(([l, h]) => (
-              <li key={h}><Link href={h} className="transition hover:text-lime-700">{l}</Link></li>
+              <li key={h}><Link href={h} className="transition hover:underline">{l}</Link></li>
             ))}
-            <li><Link href="/blog" className="transition hover:text-lime-700">Blog</Link></li>
+            <li><Link href="/blog" className="transition hover:underline">Blog</Link></li>
           </ul>
         </div>
 
         <div>
-          <h3 className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">Services</h3>
+          <h3 className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Services</h3>
           <ul className="mt-5 grid grid-cols-1 gap-3 text-ink-soft">
             {treatments.filter((t) => ["erectile-dysfunction", "infertility-azoospermia", "couple-problems", "male-infertility", "sperm-count", "sperm-motility", "premature-ejaculation"].includes(t.slug)).map((t) => (
-              <li key={t.slug}><Link href={`/treatments/${t.slug}`} className="transition hover:text-lime-700">{t.name}</Link></li>
+              <li key={t.slug}><Link href={`/treatments/${t.slug}`} className="transition hover:underline">{t.name}</Link></li>
             ))}
           </ul>
         </div>
 
         <div>
-          <h3 className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">Connect with us</h3>
+          <h3 className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Connect with us</h3>
           <ul className="mt-5 grid gap-5 text-sm text-ink-soft">
             {site.branches.map((b) => (
               <li key={b.id} className="flex gap-3">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-lime-700" />
-                <span><strong className="block text-ink">{b.name}</strong>{b.address}<a href={`tel:${b.phone.tel}`} className="mt-1 block text-ink transition hover:text-lime-700">{b.phone.display}</a></span>
+                <span><strong className="block text-ink">{b.name}</strong>{b.address}<a href={`tel:${b.phone.tel}`} className="mt-1 block text-ink transition hover:underline">{b.phone.display}</a></span>
               </li>
             ))}
             <li className="flex gap-3">
               <Mail className="mt-0.5 size-4 shrink-0 text-lime-700" />
-              <span className="grid">{site.emails.map((e) => <a key={e} href={`mailto:${e}`} className="transition hover:text-lime-700">{e}</a>)}</span>
+              <span className="grid">{site.emails.map((e) => <a key={e} href={`mailto:${e}`} className="transition hover:underline">{e}</a>)}</span>
             </li>
           </ul>
         </div>

@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #17201a;
-  --color-ink-soft: #2e3931;
-  --color-muted: #5d6a61;
-  --color-line: #ebe4d6;
-  --color-cream: #fbf6ee;
-  --color-mist: #f3ede2;
-  --color-block: #fdeedb;
+  --color-ink: #111111;
+  --color-ink-soft: #1c1c1c;
+  --color-muted: #333333;
+  --color-line: #e3ead8;
+  --color-cream: #f4f9ea;
+  --color-mist: #eef6e0;
+  --color-block: #e6f2d0;
   --color-lime-50: #f2f8e4;
   --color-lime-100: #e2f0c2;
   --color-lime-200: #c9e494;
@@ -17,6 +17,7 @@
   --color-lime-700: #45720f;
   --color-lime-800: #35590b;
   --color-orange: #f2921d;
+  --color-orange-500: #e3800c;
   --color-orange-600: #c2620a;
 
   --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
@@ -67,8 +68,8 @@
     @apply inline-flex items-center gap-3 text-[0.72rem] font-semibold tracking-[0.2em] uppercase;
   }
   .eyebrow::before, .eyebrow-dark::before { content: ""; @apply h-0.5 w-7 bg-orange; }
-  .eyebrow { @apply text-lime-700; }
-  .eyebrow-dark { @apply text-lime-700; }
+  .eyebrow { @apply text-ink; }
+  .eyebrow-dark { @apply text-ink; }
   .h-display { @apply font-display font-semibold tracking-[-0.03em] text-balance; }
   .glass { @apply border border-line bg-white; }
   .prose-fortius p { @apply mb-5 leading-[1.8] text-ink-soft/90; }
@@ -89,12 +90,12 @@
   .prose-blog > :first-child { @apply mt-0; }
   .prose-blog strong, .prose-blog b { @apply font-semibold text-ink; }
   .prose-blog u { @apply no-underline; }
-  .prose-blog a { @apply font-semibold text-lime-800 underline decoration-lime-300 decoration-2 underline-offset-4 transition hover:decoration-lime-700; }
+  .prose-blog a { @apply font-semibold text-ink underline decoration-lime-300 decoration-2 underline-offset-4 transition hover:decoration-lime-700; }
   .prose-blog ol { @apply mb-6 grid list-none gap-2.5 [counter-reset:item]; }
   .prose-blog ol > li { @apply [counter-increment:item]; }
   .prose-blog ol > li::before {
     content: counter(item);
-    @apply grid size-[1.4rem] place-items-center rounded-full bg-lime-100 text-xs font-bold text-lime-800;
+    @apply grid size-[1.4rem] place-items-center rounded-full bg-lime-100 text-xs font-bold text-ink;
     background-image: none;
     top: 0.2em;
   }
@@ -102,7 +103,7 @@
   .prose-blog table { @apply mb-8 block w-full overflow-x-auto rounded-lg border border-line text-sm; border-collapse: collapse; }
   .prose-blog td, .prose-blog th { @apply border border-line px-4 py-3 align-top text-ink-soft; }
   .prose-blog tr:first-child td { @apply bg-cream font-semibold text-ink; }
-  .text-accent { @apply text-lime-700; }
+  .text-accent { @apply text-ink; }
   .no-scrollbar { scrollbar-width: none; }
   .no-scrollbar::-webkit-scrollbar { display: none; }
 }

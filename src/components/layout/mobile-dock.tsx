@@ -46,7 +46,7 @@ export function MobileDock() {
           <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="grid size-12 shrink-0 place-items-center rounded-full bg-[#25D366] text-white active:scale-95" aria-label="Chat on WhatsApp">
             <SocialIcon name="WhatsApp" className="size-5" />
           </a>
-          <button onClick={() => open()} className="flex h-12 flex-1 items-center justify-center gap-2 rounded-md bg-lime-700 font-semibold text-white active:scale-[0.98]">
+          <button onClick={() => open()} className="flex h-12 flex-1 items-center justify-center gap-2 rounded-md bg-orange font-semibold text-ink active:scale-[0.98]">
             <CalendarCheck className="size-4" /> Book Appointment
           </button>
         </div>
@@ -92,7 +92,7 @@ export function MobileDock() {
                     ))}
                     <motion.button type="button" onClick={() => { setMenu(false); open(); }}
                       initial={{ opacity: 0, x: 12 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.15 }}
-                      className="mt-1 flex h-12 items-center justify-center gap-2 rounded-md bg-lime-700 font-semibold text-white transition hover:bg-lime-800">
+                      className="mt-1 flex h-12 items-center justify-center gap-2 rounded-md bg-orange font-semibold text-ink transition hover:bg-orange-500">
                       <CalendarCheck className="size-4" /> Book an appointment
                     </motion.button>
                   </div>
@@ -106,7 +106,7 @@ export function MobileDock() {
               aria-expanded={menu}
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.95 }}
-              className="relative flex h-14 items-center gap-2.5 rounded-full bg-lime-700 pr-6 pl-5 font-semibold text-white shadow-lift"
+              className="relative flex h-14 items-center gap-2.5 rounded-full bg-orange pr-6 pl-5 font-semibold text-ink shadow-lift"
             >
               {!menu && (
                 <span className="absolute -top-0.5 -right-0.5 flex size-3.5">

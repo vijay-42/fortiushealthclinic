@@ -89,14 +89,14 @@ const reviewers = ["Ganaesh Kajare", "Syed Shoaib", "Ashok Kumar", "Bisha Singh"
 
 function CallBand() {
   return (
-    <section className="bg-lime-800 py-14 text-white">
+    <section className="bg-block py-14 text-ink">
       <div className="container-x flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-        <h2 className="h-display text-3xl sm:text-4xl">Your First Step Towards <span className="text-lime-200">Starting a Family</span></h2>
+        <h2 className="h-display text-3xl sm:text-4xl">Your First Step Towards <span className="text-ink">Starting a Family</span></h2>
         <div className="flex flex-wrap gap-3">
-          <a href={`tel:${site.phone.tel}`} className="inline-flex h-12 items-center gap-2 rounded-md bg-white px-6 font-semibold text-ink transition hover:bg-lime-50">
+          <a href={`tel:${site.phone.tel}`} className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/15 bg-white px-6 font-semibold text-ink transition hover:border-ink/40">
             <Phone className="size-4" /> {site.phone.display}
           </a>
-          <BookButton className="inline-flex h-12 items-center gap-2 rounded-md border border-white/30 px-6 font-semibold transition hover:border-white">
+          <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink transition hover:bg-orange-500">
             <CalendarCheck className="size-4" /> Book Appointment
           </BookButton>
         </div>
@@ -114,18 +114,18 @@ export default function SexologistInBangalorePage() {
       <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }} />
 
       {/* Hero + lead form */}
-      <section className="relative -mt-[4.5rem] bg-cream pt-28 pb-14 lg:pt-32 lg:pb-20">
+      <section className="relative -mt-[5rem] bg-white pt-[7.5rem] pb-14 lg:-mt-[5.5rem] lg:pt-36 lg:pb-20">
         <div className="container-x grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
           <Reveal>
             <span className="eyebrow">Sexual health clinic · Bangalore</span>
             <h1 className="h-display mt-5 text-[2.5rem] leading-[1.02] sm:text-6xl lg:text-[3.6rem]">
-              Trusted Sexologist <span className="text-lime-700">in Bangalore</span>
+              Trusted Sexologist <span className="text-ink">in Bangalore</span>
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">
               Confidential, personalised care from {doctor.name} — {doctor.credentials} — at Fortius Health Clinic, Richards Town &amp; HSR Layout.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-lime px-6 font-semibold text-white transition hover:bg-lime-700">
+              <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink transition hover:bg-orange-500">
                 <CalendarCheck className="size-4" /> Book Appointment
               </BookButton>
               <a href={`tel:${site.phone.tel}`} className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/15 px-6 font-semibold transition hover:border-ink/40 hover:bg-white">
@@ -145,7 +145,7 @@ export default function SexologistInBangalorePage() {
 
           <Reveal delay={0.1} id="enquiry">
             <div className="rounded-xl bg-block p-6 shadow-lift sm:p-8">
-              <p className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">Free callback</p>
+              <p className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Free callback</p>
               <h2 className="h-display mt-1 text-2xl text-ink sm:text-3xl">Why thousands of patients trust us</h2>
               <p className="mt-2 flex items-center gap-2 text-sm text-muted"><Lock className="size-3.5" /> Your details stay 100% confidential.</p>
               <div className="mt-6"><EnquiryForm source="lp-sexologist-in-bangalore" /></div>
@@ -196,11 +196,11 @@ export default function SexologistInBangalorePage() {
       </section>
 
       {/* Shockwave therapy */}
-      <section className="bg-block py-20 text-ink lg:py-28">
+      <section className="bg-white py-20 text-ink lg:py-28">
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_0.8fr_1fr] lg:items-center">
           <Reveal>
             <span className="eyebrow">What is Li-ESWT?</span>
-            <h2 className="h-display mt-5 text-4xl leading-[1.05] sm:text-5xl">Shockwave Therapy for <span className="text-lime-700">Erectile Dysfunction</span></h2>
+            <h2 className="h-display mt-5 text-4xl leading-[1.05] sm:text-5xl">Shockwave Therapy for <span className="text-ink">Erectile Dysfunction</span></h2>
             <p className="mt-6 leading-relaxed text-ink-soft">Low-intensity shockwave therapy (Li-ESWT) is a non-surgical treatment option for erectile dysfunction caused by reduced blood flow. It uses gentle acoustic waves to support healthy blood circulation in the treated area. The procedure is non-invasive and does not require medication or downtime. Our doctors will assess whether this therapy is suitable for you during your consultation.</p>
           </Reveal>
           <Reveal delay={0.1} className="mx-auto w-full max-w-xs rounded-xl bg-white p-6">
@@ -222,7 +222,7 @@ export default function SexologistInBangalorePage() {
                 </ul>
               </div>
             ))}
-            <BookButton concern="erectile-dysfunction" className="inline-flex h-12 w-fit items-center gap-2 rounded-md bg-lime px-6 font-semibold text-white transition hover:bg-lime-600">
+            <BookButton concern="erectile-dysfunction" className="inline-flex h-12 w-fit items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink transition hover:bg-orange-500">
               <CalendarCheck className="size-4" /> Ask about shockwave therapy
             </BookButton>
           </Reveal>
@@ -239,7 +239,7 @@ export default function SexologistInBangalorePage() {
           <Stagger className="mt-12 grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
             {protocol.map((p, i) => (
               <RevealItem key={p.title} className="bg-white p-7">
-                <span className="h-display text-4xl text-lime-700">0{i + 1}</span>
+                <span className="h-display text-4xl text-ink">0{i + 1}</span>
                 <p className="mt-6 text-lg font-semibold">{p.title}</p>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{p.text}</p>
               </RevealItem>
@@ -249,7 +249,7 @@ export default function SexologistInBangalorePage() {
       </section>
 
       {/* Conditions we treat */}
-      <section className="bg-cream py-20 lg:py-28">
+      <section className="bg-white py-20 lg:py-28">
         <div className="container-x">
           <SectionHeading eyebrow="Treatments" title={<>Conditions <span className="text-accent">We Treat</span></>} />
           <Stagger className="mt-12 grid gap-5 md:grid-cols-3">
@@ -299,7 +299,7 @@ export default function SexologistInBangalorePage() {
       </section>
 
       {/* Doctor */}
-      <section className="bg-cream py-20 lg:py-28">
+      <section className="bg-white py-20 lg:py-28">
         <div className="container-x">
           <SectionHeading align="center" title={<>Consult an Experienced Sexologist in Bangalore <span className="text-accent">for Sexual Wellness</span></>} titleClassName="lg:text-[2.9rem]! lg:leading-[1.1]!" className="mb-14" />
           <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
@@ -308,7 +308,7 @@ export default function SexologistInBangalorePage() {
                 <Image src={doctor.awardImage} alt={`${doctor.name} receiving the Pride of Nation award`} fill sizes="(min-width:1024px) 45vw, 90vw" className="object-cover object-top" />
               </div>
               <div className="absolute -bottom-5 left-5 flex items-center gap-3 rounded-lg bg-white px-5 py-3 shadow-lift">
-                <span className="h-display text-4xl text-orange-600">13+</span>
+                <span className="h-display text-4xl text-ink">13+</span>
                 <span className="text-sm leading-tight text-muted">Years of<br />experience</span>
               </div>
             </Reveal>
@@ -318,7 +318,7 @@ export default function SexologistInBangalorePage() {
               <p className="mt-4 inline-flex items-center gap-2 rounded-md bg-white px-4 py-2 text-sm font-bold text-ink-soft"><Stethoscope className="size-4 text-lime-700" /> {doctor.credentials}</p>
               <p className="mt-6 leading-relaxed text-muted">{doctor.bio}</p>
               <div className="mt-8 flex flex-wrap gap-3">
-                <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-lime-700 px-6 font-semibold text-white transition hover:bg-lime-800"><CalendarCheck className="size-4" /> Book with Dr. Jameel</BookButton>
+                <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink transition hover:bg-orange-500"><CalendarCheck className="size-4" /> Book with Dr. Jameel</BookButton>
                 <Link href="/doctors" className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/15 px-6 font-semibold transition hover:border-ink/40 hover:bg-white">Full profile <ArrowRight className="size-4" /></Link>
               </div>
             </Reveal>
@@ -329,7 +329,7 @@ export default function SexologistInBangalorePage() {
       <Accolades />
 
       {/* Gallery */}
-      <section className="border-y border-line bg-cream py-16">
+      <section className="border-y border-line bg-white py-16">
         <div className="container-x mb-8 flex items-end justify-between gap-4">
           <SectionHeading eyebrow="Our gallery" title="Clinic Infrastructure Gallery" titleClassName="lg:text-[2.6rem]!" />
           <Link href="/gallery" className="shrink-0 text-sm font-semibold underline underline-offset-4">View all</Link>
@@ -354,7 +354,7 @@ export default function SexologistInBangalorePage() {
       </section>
 
       {/* Testimonials */}
-      <section id="testimonials" className="bg-cream py-20 lg:py-28">
+      <section id="testimonials" className="bg-white py-20 lg:py-28">
         <div className="container-x">
           <div className="grid gap-8 lg:grid-cols-2 lg:items-end lg:gap-16">
             <SectionHeading eyebrow="Testimonials" title={<>Our Special <span className="text-accent">Patients Say</span></>} />
@@ -383,7 +383,7 @@ export default function SexologistInBangalorePage() {
       </section>
 
       {/* Contact */}
-      <section id="contact" className="bg-cream py-20 lg:py-28">
+      <section id="contact" className="bg-white py-20 lg:py-28">
         <div className="container-x grid gap-12 lg:grid-cols-2">
           <Reveal>
             <span className="eyebrow">Contact us</span>
@@ -397,7 +397,7 @@ export default function SexologistInBangalorePage() {
           </Reveal>
           <Reveal delay={0.1}>
             <div className="rounded-xl bg-block p-7 sm:p-10">
-              <p className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">Enquiry form</p>
+              <p className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Enquiry form</p>
               <h2 className="h-display mt-1 text-3xl text-ink sm:text-4xl">Book an Appointment with us</h2>
               <div className="mt-8"><EnquiryForm source="lp-sexologist-in-bangalore-contact" /></div>
             </div>

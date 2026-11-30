@@ -21,7 +21,7 @@ export function DoctorSpotlight({ showTeam = true }: { showTeam?: boolean }) {
               </div>
               <div className="mt-6 text-center">
                 <p className="h-display text-2xl">{doctor.name}</p>
-                <p className="mt-1 font-semibold text-lime-700">{doctor.role}</p>
+                <p className="mt-1 font-semibold text-ink">{doctor.role}</p>
               </div>
             </div>
           </Reveal>

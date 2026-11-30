@@ -56,7 +56,7 @@ export function TreatmentExplorer() {
                 )}
                 <div className="flex flex-1 flex-col p-6">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">{categories.find((c) => c.id === t.category)?.label}</span>
+                    <span className="text-xs font-bold tracking-[0.14em] text-ink uppercase">{categories.find((c) => c.id === t.category)?.label}</span>
                     <span className="grid size-10 place-items-center rounded-full border border-line transition group-hover:rotate-45 group-hover:border-lime-700 group-hover:bg-lime-700 group-hover:text-white"><ArrowUpRight className="size-4" /></span>
                   </div>
                   <h2 className="h-display mt-3 text-2xl">{t.name}</h2>

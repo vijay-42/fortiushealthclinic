@@ -46,7 +46,7 @@ export function ScrollStory() {
                 <AnimatePresence mode="wait">
                   <motion.div key={i} initial={reduce ? false : { opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -40 }} transition={{ duration: 0.55, ease }}>
                     <span className="grid size-14 place-items-center rounded-xl bg-lime-50 text-lime-700"><c.icon className="size-6" /></span>
-                    <p className="mt-6 text-sm font-bold tracking-[0.14em] text-orange-600 uppercase">{c.kicker}</p>
+                    <p className="mt-6 text-sm font-bold tracking-[0.14em] text-ink uppercase">{c.kicker}</p>
                     <h2 className="h-display mt-3 text-5xl leading-[1.05] xl:text-6xl">{c.title}</h2>
                     <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted">{c.text}</p>
                   </motion.div>
@@ -86,7 +86,7 @@ export function ScrollStory() {
                 <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-mist">
                   <Image src={ch.image} alt={ch.alt} fill sizes="90vw" className="object-cover" />
                 </div>
-                <p className="mt-5 text-xs font-bold tracking-[0.14em] text-orange-600 uppercase">{ch.kicker}</p>
+                <p className="mt-5 text-xs font-bold tracking-[0.14em] text-ink uppercase">{ch.kicker}</p>
                 <h3 className="h-display mt-2 text-3xl">{ch.title}</h3>
                 <p className="mt-3 leading-relaxed text-muted">{ch.text}</p>
               </motion.div>

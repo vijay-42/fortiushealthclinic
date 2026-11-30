@@ -45,7 +45,7 @@ export function ConditionsTabs() {
           </div>
           <AnimatePresence mode="wait">
             <motion.div key={item.title} initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -12 }} transition={{ duration: 0.4 }}>
-              <p className="text-sm font-bold tracking-[0.14em] text-lime-700 uppercase">Treatments available</p>
+              <p className="text-sm font-bold tracking-[0.14em] text-ink uppercase">Treatments available</p>
               <h3 className="h-display mt-3 text-4xl sm:text-5xl">{item.title}</h3>
               <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                 {item.options.map((o, i) => (

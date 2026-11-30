@@ -123,11 +123,11 @@ function BookingDrawer({ initialConcern, onClose }: { initialConcern?: string; o
         animate={{ x: 0 }}
         exit={{ x: "100%" }}
         transition={{ type: "spring", stiffness: 260, damping: 32 }}
-        className="relative flex h-full w-full max-w-xl flex-col overflow-y-auto bg-cream outline-none sm:rounded-l-xl"
+        className="relative flex h-full w-full max-w-xl flex-col overflow-y-auto bg-white outline-none sm:rounded-l-xl"
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-cream/90 px-6 py-5 sm:px-8">
+        <div className="sticky top-0 z-10 flex items-center justify-between border-b border-line bg-white/90 px-6 py-5 sm:px-8">
           <div>
-            <p className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">Book an appointment</p>
+            <p className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Book an appointment</p>
             <p className="mt-1 flex items-center gap-1.5 text-sm text-muted"><Lock className="size-3.5" /> 100% confidential</p>
           </div>
           <button onClick={onClose} className="grid size-11 place-items-center rounded-full bg-white shadow-soft transition hover:rotate-90" aria-label="Close booking">
@@ -207,7 +207,7 @@ function BookingDrawer({ initialConcern, onClose }: { initialConcern?: string; o
                   </div>
                   <div className="mt-8 flex justify-between">
                     <button type="button" onClick={() => setStep(0)} className="inline-flex items-center gap-2 font-semibold text-muted"><ArrowLeft className="size-4" /> Back</button>
-                    <button type="button" onClick={() => setStep(2)} className="inline-flex h-12 items-center gap-2 rounded-md bg-lime-700 px-6 font-semibold text-white">Continue <ArrowRight className="size-4" /></button>
+                    <button type="button" onClick={() => setStep(2)} className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink">Continue <ArrowRight className="size-4" /></button>
                   </div>
                 </motion.div>
               )}
@@ -237,7 +237,7 @@ function BookingDrawer({ initialConcern, onClose }: { initialConcern?: string; o
                   </div>
                   <div className="mt-8 flex justify-between">
                     <button type="button" onClick={() => setStep(1)} className="inline-flex items-center gap-2 font-semibold text-muted"><ArrowLeft className="size-4" /> Back</button>
-                    <button type="button" onClick={() => setStep(3)} className="inline-flex h-12 items-center gap-2 rounded-md bg-lime-700 px-6 font-semibold text-white">{slot ? "Continue" : "Skip"} <ArrowRight className="size-4" /></button>
+                    <button type="button" onClick={() => setStep(3)} className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink">{slot ? "Continue" : "Skip"} <ArrowRight className="size-4" /></button>
                   </div>
                 </motion.div>
               )}
@@ -256,7 +256,7 @@ function BookingDrawer({ initialConcern, onClose }: { initialConcern?: string; o
                   </div>
                   {error && <p className="mt-4 text-sm font-semibold text-red-600" role="alert">{error}</p>}
                   {status === "error" && <p className="mt-4 text-sm font-semibold text-red-600" role="alert">Something went wrong. Please call us or use WhatsApp.</p>}
-                  <button type="submit" disabled={status === "sending"} className="mt-6 inline-flex h-14 w-full items-center justify-center gap-2 rounded-md bg-lime font-bold text-white transition hover:bg-lime-600 hover:text-white disabled:opacity-60">
+                  <button type="submit" disabled={status === "sending"} className="mt-6 inline-flex h-14 w-full items-center justify-center gap-2 rounded-md bg-orange font-bold text-ink transition hover:bg-orange-500 disabled:opacity-60">
                     {status === "sending" ? "Sending…" : "Consult Now to Fortius"} <ArrowRight className="size-5" />
                   </button>
                   <div className="my-5 flex items-center gap-3 text-xs font-semibold text-muted uppercase"><span className="h-px flex-1 bg-line" /> or <span className="h-px flex-1 bg-line" /></div>

@@ -7,6 +7,7 @@ import { ConditionsTabs } from "@/components/sections/conditions-tabs";
 import { Accolades } from "@/components/sections/accolades";
 import { PatientServices } from "@/components/sections/patient-services";
 import { DoctorSpotlight } from "@/components/sections/doctor-spotlight";
+import { ServicesStrip } from "@/components/sections/services-strip";
 import { TestimonialsMarquee } from "@/components/sections/testimonials-marquee";
 import { BlogGrid } from "@/components/sections/blog-grid";
 import { FaqEnquiry } from "@/components/sections/faq-enquiry";
@@ -19,6 +20,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <ServicesStrip />
       <AboutIntro />
       <ScrollStory />
       <ServicesGrid />

@@ -83,7 +83,7 @@ export function ClinicTour() {
           >
             <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-mist">
               <Image src={s.src} alt={s.title} fill draggable={false} sizes="(min-width:640px) 352px, 78vw" className="object-cover transition duration-700 group-hover:scale-105" />
-              <span className="absolute top-4 left-4 rounded-md bg-white px-2.5 py-1 text-xs font-bold text-lime-700">{String(i + 1).padStart(2, "0")}</span>
+              <span className="absolute top-4 left-4 rounded-md bg-white px-2.5 py-1 text-xs font-bold text-ink">{String(i + 1).padStart(2, "0")}</span>
             </div>
             <figcaption className="mt-4">
               <p className="text-lg font-bold">{s.title}</p>

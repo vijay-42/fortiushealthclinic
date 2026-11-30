@@ -67,7 +67,7 @@ function Title({ s, as }: { s: Slide; as: "h1" | "p" }) {
   const T = as;
   return (
     <T className="h-display text-[2.1rem] leading-[1.06] text-ink md:text-4xl xl:text-[2.75rem]">
-      {s.title} <span className="text-lime-700">{s.accent}</span>
+      {s.title} <span className="text-ink">{s.accent}</span>
     </T>
   );
 }
@@ -75,7 +75,7 @@ function Title({ s, as }: { s: Slide; as: "h1" | "p" }) {
 function Actions({ s, onBook }: { s: Slide; onBook: () => void }) {
   return (
     <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-      <button type="button" onClick={onBook} className="inline-flex h-12 items-center gap-2 rounded-md bg-lime-700 px-6 font-semibold text-white transition hover:bg-lime-800">
+      <button type="button" onClick={onBook} className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink transition hover:bg-orange-500">
         <CalendarCheck className="size-4" /> Book an Appointment
       </button>
       <Link href={s.link.href} className="group inline-flex items-center gap-2 font-semibold text-ink">
@@ -129,7 +129,7 @@ export function Hero() {
   const s = slides[i];
 
   return (
-    <section ref={section} className="relative -mt-[4.5rem] overflow-hidden bg-lime-50 pt-[5.5rem] lg:pt-24">
+    <section ref={section} className="relative -mt-[5rem] overflow-hidden bg-white pt-[6rem] lg:-mt-[5.5rem] lg:pt-[7rem]">
       <div onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}>
         {/* Track: the active slide is centred, neighbours peek in at the edges */}
         <div className="relative" aria-roledescription="carousel" aria-label="Highlights">
@@ -209,11 +209,11 @@ export function Hero() {
       </div>
 
       {/* Trust strip */}
-      <div className="relative mt-10 bg-lime-700 py-4 lg:mt-12">
+      <div className="relative mt-10 bg-block py-4 lg:mt-12">
         <Marquee duration={45}>
           {trust.map(({ icon: I, label }) => (
-            <span key={label} className="flex shrink-0 items-center gap-2.5 text-sm font-semibold whitespace-nowrap text-white">
-              <I className="size-4 text-orange" /> {label} <span className="ml-4 size-1.5 rounded-full bg-orange" />
+            <span key={label} className="flex shrink-0 items-center gap-2.5 text-sm font-semibold whitespace-nowrap text-ink">
+              <I className="size-4 text-lime-700" /> {label} <span className="ml-4 size-1.5 rounded-full bg-orange" />
             </span>
           ))}
         </Marquee>

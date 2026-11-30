@@ -24,7 +24,7 @@ export default function BlogPage() {
       }} />
       <PageHero
         eyebrow="Blog"
-        title={<>Men’s health, <span className="text-lime-700">explained simply</span></>}
+        title={<>Men’s health, <span className="text-ink">explained simply</span></>}
         text="Clear, doctor-reviewed answers to the questions men often hesitate to ask — from erectile dysfunction and fertility to testosterone and everyday sexual wellness."
         image="/images/gallery/interior-3.jpg"
         crumbs={[{ label: "Blog" }]}

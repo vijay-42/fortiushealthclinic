@@ -22,7 +22,7 @@ export function FaqEnquiry({ faqs }: { faqs: Faq[] }) {
             <div className="relative flex items-center gap-4">
               <Image src="/images/team/reception-team.png" alt="" width={80} height={80} className="size-16 rounded-lg object-cover" />
               <div>
-                <p className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">Enquiry form</p>
+                <p className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Enquiry form</p>
                 <h2 className="h-display mt-1 text-3xl text-ink sm:text-4xl">Ready to get started with Fortius</h2>
               </div>
             </div>

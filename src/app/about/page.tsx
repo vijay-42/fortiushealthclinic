@@ -21,7 +21,7 @@ export default function AboutPage() {
   return (
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Physician", name: doctor.name, description: doctor.long, image: doctor.image, medicalSpecialty: "Sexual health", worksFor: { "@type": "MedicalClinic", name: "Fortius Health Clinic" } }} />
-      <PageHero eyebrow="Best Sex Doctor In Bangalore" title={<>Best Sexologist <span className="text-lime-700">in Bangalore</span></>} text={about.homeIntro[1]} image="/images/gallery/exterior-1.jpg" crumbs={[{ label: "About Us" }]} />
+      <PageHero eyebrow="Best Sex Doctor In Bangalore" title={<>Best Sexologist <span className="text-ink">in Bangalore</span></>} text={about.homeIntro[1]} image="/images/gallery/exterior-1.jpg" crumbs={[{ label: "About Us" }]} />
 
       <section className="py-24 lg:py-32">
         <div className="container-x grid items-center gap-16 lg:grid-cols-2">
@@ -54,7 +54,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section id="founder" className="scroll-mt-28 bg-cream py-24 lg:py-32">
+      <section id="founder" className="scroll-mt-28 bg-white py-24 lg:py-32">
         <div className="container-x grid items-center gap-14 lg:grid-cols-[1.1fr_1fr]">
           <Reveal>
             <span className="eyebrow">Founder</span>
@@ -62,7 +62,7 @@ export default function AboutPage() {
             <p className="mt-4 inline-flex items-center gap-2 rounded-md bg-white px-4 py-2 text-sm font-bold"><GraduationCap className="size-4 text-lime-700" /> {doctor.credentials}</p>
             <p className="mt-6 text-lg leading-relaxed text-muted">{doctor.long}</p>
             <p className="mt-6 flex items-center gap-2 font-semibold"><Globe2 className="size-5 text-lime-700" /> Serving patients across India &amp; the Middle East</p>
-            <BookButton className="mt-8 inline-flex h-14 items-center gap-2 rounded-md bg-lime-700 px-7 font-semibold text-white transition hover:bg-lime hover:text-white">
+            <BookButton className="mt-8 inline-flex h-14 items-center gap-2 rounded-md bg-orange px-7 font-semibold text-ink transition hover:bg-orange-500">
               <CalendarCheck className="size-5" /> Book an Appointment
             </BookButton>
           </Reveal>

@@ -11,10 +11,10 @@ export const metadata: Metadata = { title: "Contact — Famous Sexologist in Ban
 export default function ContactPage() {
   return (
     <>
-      <PageHero eyebrow="Get in touch" title={<>Famous Sexologist in Bangalore — <span className="text-lime-700">Dr. Mujahid Jameel</span></>} image="/images/gallery/exterior-6.jpg" crumbs={[{ label: "Contact" }]}>
+      <PageHero eyebrow="Get in touch" title={<>Famous Sexologist in Bangalore — <span className="text-ink">Dr. Mujahid Jameel</span></>} image="/images/gallery/exterior-6.jpg" crumbs={[{ label: "Contact" }]}>
         <div className="flex flex-wrap gap-3">
-          <a href={`tel:${site.phone.tel}`} className="inline-flex h-14 items-center gap-2 rounded-md bg-lime px-7 font-bold text-white"><Phone className="size-5" /> {site.phone.display}</a>
-          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="inline-flex h-14 items-center gap-2 rounded-md border border-ink/20 px-7 font-semibold transition hover:border-lime-700 hover:text-lime-700"><MessageCircle className="size-5" /> WhatsApp</a>
+          <a href={`tel:${site.phone.tel}`} className="inline-flex h-14 items-center gap-2 rounded-md bg-orange px-7 font-bold text-ink"><Phone className="size-5" /> {site.phone.display}</a>
+          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="inline-flex h-14 items-center gap-2 rounded-md border border-ink/20 px-7 font-semibold transition hover:border-lime-700 hover:underline"><MessageCircle className="size-5" /> WhatsApp</a>
         </div>
       </PageHero>
       <section id="form" className="scroll-mt-28 pt-20 lg:pt-28">

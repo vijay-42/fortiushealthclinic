@@ -13,20 +13,20 @@ export function PageHero({
   eyebrow?: string; title: React.ReactNode; text?: React.ReactNode; image?: string; crumbs?: { label: string; href?: string }[]; children?: React.ReactNode;
 }) {
   return (
-    <section className="relative -mt-[4.5rem] overflow-hidden bg-block pt-36 pb-20 text-ink lg:pt-44 lg:pb-28">
+    <section className="relative -mt-[5rem] overflow-hidden bg-white pt-[9.5rem] pb-20 text-ink lg:-mt-[5.5rem] lg:pt-[12rem] lg:pb-28">
       {image && (
         <motion.div initial={{ scale: 1.1, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} transition={{ duration: 1.6, ease }} className="absolute inset-y-0 right-0 w-full lg:w-[58%] lg:[mask-image:linear-gradient(to_right,transparent_10%,black_55%)]">
           <Image src={image} alt="" fill priority sizes="(min-width: 1024px) 58vw, 100vw" className="object-cover" />
         </motion.div>
       )}
-      <div className="absolute inset-0 bg-block/80 lg:hidden" />
+      <div className="absolute inset-0 bg-white/85 lg:hidden" />
       <div className="container-x relative">
         <motion.nav initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.6 }} aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-sm text-muted">
-          <Link href="/" className="hover:text-lime-700">Home</Link>
+          <Link href="/" className="hover:underline">Home</Link>
           {crumbs.map((c) => (
             <span key={c.label} className="flex items-center gap-1.5">
               <ChevronRight className="size-3.5" />
-              {c.href ? <Link href={c.href} className="hover:text-lime-700">{c.label}</Link> : <span className="text-ink">{c.label}</span>}
+              {c.href ? <Link href={c.href} className="hover:underline">{c.label}</Link> : <span className="text-ink">{c.label}</span>}
             </span>
           ))}
         </motion.nav>

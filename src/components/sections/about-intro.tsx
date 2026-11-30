@@ -24,7 +24,7 @@ export function AboutIntro() {
             <div className="col-span-3 row-span-2 hidden flex-col justify-center rounded-xl bg-block p-6 text-ink sm:flex">
               <Quote className="size-6 text-lime-700" />
               <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-soft">{about.quote}</p>
-              <p className="h-display mt-2 text-lg text-lime-700">{doctor.name}</p>
+              <p className="h-display mt-2 text-lg text-ink">{doctor.name}</p>
             </div>
             <div className="relative col-span-3 row-span-2 overflow-hidden rounded-xl sm:hidden">
               <Image src="/images/gallery/interior-3.jpg" alt="" fill sizes="60vw" className="object-cover" />
@@ -33,7 +33,7 @@ export function AboutIntro() {
           <div className="mt-4 rounded-xl bg-block p-6 text-ink sm:hidden">
             <Quote className="size-6 text-lime-700" />
             <p className="mt-2 text-sm leading-relaxed text-ink-soft">{about.quote}</p>
-            <p className="h-display mt-2 text-lg text-lime-700">{doctor.name}</p>
+            <p className="h-display mt-2 text-lg text-ink">{doctor.name}</p>
           </div>
         </Reveal>
 
@@ -51,7 +51,7 @@ export function AboutIntro() {
           <Reveal delay={0.2} className="mt-10 grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-line bg-line sm:grid-cols-4">
             {stats.map((s) => (
               <div key={s.label} className="bg-white p-5 transition-colors duration-500 hover:bg-lime-50">
-                <p className="h-display text-3xl text-lime-700 sm:text-4xl"><Counter value={s.value} suffix={s.suffix} decimals={s.decimals} /></p>
+                <p className="h-display text-3xl text-ink sm:text-4xl"><Counter value={s.value} suffix={s.suffix} decimals={s.decimals} /></p>
                 <p className="mt-1 text-xs font-semibold text-muted">{s.label}</p>
               </div>
             ))}

@@ -22,7 +22,6 @@ export const metadata: Metadata = {
   applicationName: site.name,
   openGraph: { type: "website", siteName: site.name, locale: "en_IN", images: ["/images/gallery/exterior-2.jpg"] },
   twitter: { card: "summary_large_image", site: "@FortiusClinic" },
-  icons: { icon: "/favicon.ico" },
   alternates: { canonical: "/" },
 };
 

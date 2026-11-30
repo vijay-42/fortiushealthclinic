@@ -68,8 +68,8 @@ export function BlogExplorer({ posts, topics }: { posts: Item[]; topics: string[
                     {p.image && <Image src={p.image.src} alt={p.imageAlt} fill sizes="(min-width:1024px) 30vw, (min-width:640px) 45vw, 90vw" className="object-cover transition duration-700 group-hover:scale-105" />}
                   </div>
                   <div className="flex flex-1 flex-col p-6">
-                    <p className="text-[0.7rem] font-bold tracking-[0.14em] text-lime-700 uppercase">{p.categories.slice(0, 2).join(" · ")}</p>
-                    <h2 className="mt-2 text-lg leading-snug font-bold group-hover:text-lime-800">{p.title}</h2>
+                    <p className="text-[0.7rem] font-bold tracking-[0.14em] text-ink uppercase">{p.categories.slice(0, 2).join(" · ")}</p>
+                    <h2 className="mt-2 text-lg leading-snug font-bold group-hover:underline">{p.title}</h2>
                     <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-muted">{p.excerpt}</p>
                     <div className="mt-auto flex items-center justify-between pt-5 text-xs text-muted">
                       <span className="flex items-center gap-3">{fmt(p.date)} <span className="flex items-center gap-1"><Clock className="size-3.5" /> {p.readMinutes} min read</span></span>
@@ -85,7 +85,7 @@ export function BlogExplorer({ posts, topics }: { posts: Item[]; topics: string[
 
       {shown < list.length && (
         <div className="mt-12 text-center">
-          <button onClick={() => setShown((s) => s + PAGE)} className="inline-flex h-12 items-center rounded-md border border-ink/20 px-7 font-semibold transition hover:border-lime-700 hover:text-lime-700">
+          <button onClick={() => setShown((s) => s + PAGE)} className="inline-flex h-12 items-center rounded-md border border-ink/20 px-7 font-semibold transition hover:border-lime-700 hover:underline">
             Load more articles ({list.length - shown} left)
           </button>
         </div>

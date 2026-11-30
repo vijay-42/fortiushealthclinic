@@ -79,7 +79,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
           {p.categories.length > 0 && (
             <div className="mt-12 flex flex-wrap items-center gap-2 border-t border-line pt-8">
               <span className="mr-1 text-sm font-semibold text-muted">Topics:</span>
-              {p.categories.map((c) => <span key={c} className="rounded-md bg-lime-50 px-3 py-1 text-sm font-semibold text-lime-800">{c}</span>)}
+              {p.categories.map((c) => <span key={c} className="rounded-md bg-lime-50 px-3 py-1 text-sm font-semibold text-ink">{c}</span>)}
             </div>
           )}
 
@@ -87,7 +87,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
             <p className="h-display text-3xl">Have a question about this?</p>
             <p className="mt-3 text-ink-soft">Speak to {doctor.name} in complete confidence at Richards Town or HSR Layout, Bangalore.</p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-lime-700 px-6 font-bold text-white transition hover:bg-lime-800">Book a consultation <ArrowRight className="size-4" /></BookButton>
+              <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-bold text-ink transition hover:bg-orange-500">Book a consultation <ArrowRight className="size-4" /></BookButton>
               <a href={`tel:${site.phone.tel}`} className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/20 px-6 font-semibold"><Phone className="size-4" /> {site.phone.display}</a>
             </div>
           </div>
@@ -106,9 +106,9 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
               <p className="mt-4 text-sm leading-relaxed text-muted">{doctor.short}</p>
             </div>
             <div className="rounded-xl bg-lime-50 p-6">
-              <p className="flex items-center gap-2 text-sm font-bold text-lime-800"><Lock className="size-4" /> 100% confidential</p>
+              <p className="flex items-center gap-2 text-sm font-bold text-ink"><Lock className="size-4" /> 100% confidential</p>
               <p className="h-display mt-2 text-2xl">Talk to a specialist today</p>
-              <BookButton className="mt-5 flex h-12 w-full items-center justify-center gap-2 rounded-md bg-lime-700 font-semibold text-white transition hover:bg-lime-800">
+              <BookButton className="mt-5 flex h-12 w-full items-center justify-center gap-2 rounded-md bg-orange font-semibold text-ink transition hover:bg-orange-500">
                 <CalendarCheck className="size-4" /> Book appointment
               </BookButton>
               <a href={`tel:${site.phone.tel}`} className="mt-3 flex h-12 w-full items-center justify-center gap-2 rounded-md bg-white font-semibold"><Phone className="size-4" /> Call now</a>
@@ -126,11 +126,11 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
       </div>
 
       {related.length > 0 && (
-        <section className="bg-cream py-20">
+        <section className="bg-white py-20">
           <div className="container-x">
             <div className="flex items-end justify-between gap-6">
               <h2 className="h-display text-4xl">Related articles</h2>
-              <Link href="/blog" className="hidden items-center gap-2 font-bold text-lime-800 sm:inline-flex">All articles <ArrowRight className="size-4" /></Link>
+              <Link href="/blog" className="hidden items-center gap-2 font-bold text-ink sm:inline-flex">All articles <ArrowRight className="size-4" /></Link>
             </div>
             <Stagger className="mt-10 grid gap-6 md:grid-cols-3">
               {related.map((r) => (
@@ -140,8 +140,8 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
                       {r.image && <Image src={r.image.src} alt={r.imageAlt} fill sizes="(min-width:768px) 30vw, 90vw" className="object-cover transition duration-700 group-hover:scale-105" />}
                     </div>
                     <div className="flex flex-1 flex-col p-6">
-                      <p className="text-[0.7rem] font-bold tracking-[0.14em] text-lime-700 uppercase">{r.categories.slice(0, 2).join(" · ")}</p>
-                      <h3 className="mt-2 text-lg leading-snug font-bold group-hover:text-lime-800">{r.title}</h3>
+                      <p className="text-[0.7rem] font-bold tracking-[0.14em] text-ink uppercase">{r.categories.slice(0, 2).join(" · ")}</p>
+                      <h3 className="mt-2 text-lg leading-snug font-bold group-hover:underline">{r.title}</h3>
                       <span className="mt-auto inline-flex items-center gap-2 pt-5 text-sm font-bold">Read article <ArrowRight className="size-4 transition group-hover:translate-x-1" /></span>
                     </div>
                   </Link>

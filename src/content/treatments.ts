@@ -15,6 +15,8 @@ export const categories: { id: CategoryId; label: string; blurb: string }[] = [
 
 type Meta = {
   slug: string;
+  /** Blog banner used as a cropped tile picture when there is no `image`. */
+  thumb?: string;
   legacy: string;
   name: string;
   category: CategoryId;
@@ -40,11 +42,13 @@ const meta: Meta[] = [
   },
   {
     slug: "delayed-ejaculation", legacy: "delayed-ejaculation", name: "Delayed Ejaculation", category: "performance", icon: "Hourglass",
+    thumb: "/images/blog/how-to-delay-ejaculation-and-last-longer-in-bed.webp",
     summary: "Fortius Health Clinic offers effective delayed ejaculation treatment in Bangalore to help individuals improve their sexual health and enhance their overall quality of life.",
     keywords: ["delayed", "late", "can't finish", "orgasm"],
   },
   {
     slug: "ejaculatory-disorders", legacy: "ejaculatory-disorders", name: "Ejaculatory Disorders", category: "performance", icon: "Activity",
+    thumb: "/images/blog/dry-orgasm.webp",
     summary: "Experience effective treatment for ejaculatory disorders in Bangalore at Fortius Health Clinic. Regain control and confidence with our specialized care.",
     keywords: ["ejaculation", "dry orgasm", "retrograde", "semen"],
   },
@@ -74,31 +78,37 @@ const meta: Meta[] = [
   },
   {
     slug: "sperm-motility", legacy: "sperm-motility", name: "Sperm Motility", category: "fertility", icon: "Waves",
+    thumb: "/images/blog/how-to-increase-seminal-fluid-volume.webp",
     summary: "Experience top-notch low-motility treatment in Bangalore at Fortius Health Clinic. Our expert team is dedicated to helping you regain your motility.",
     keywords: ["motility", "movement", "asthenozoospermia", "semen"],
   },
   {
     slug: "varicocele", legacy: "varicocele", name: "Varicocele", category: "fertility", icon: "GitBranch",
+    thumb: "/images/blog/sperm-cramps.webp",
     summary: "Find the best varicocele treatment in Bangalore at Fortius Health Clinic. Our best doctor for varicocele in Bangalore offers you the best treatment.",
     keywords: ["vein", "scrotum", "swelling", "testicle pain", "laparoscopic"],
   },
   {
     slug: "circumcision", legacy: "circumcision", name: "Circumcision", category: "procedures", icon: "Scissors",
+    thumb: "/images/blog/how-to-heal-foreskin-cuts.webp",
     summary: "Fortius Health Clinic offers expert foreskin removal surgery in Bangalore. Our experienced surgeons provide safe and effective solutions for your peace of mind.",
     keywords: ["foreskin", "phimosis", "laser", "tight"],
   },
   {
     slug: "penile-enlargement", legacy: "penile-enlargement", name: "Penile Enlargement", category: "procedures", icon: "Maximize2",
+    thumb: "/images/blog/how-to-increase-penile-size-and-strength.webp",
     summary: "Enhance your performance with our Penile girth enhancement treatment in Bangalore. Our team provides solutions to help you achieve your goals discreetly and effectively.",
     keywords: ["size", "girth", "length", "enhancement"],
   },
   {
     slug: "peyronies-disease", legacy: "peyronies-disease", name: "Peyronie’s Disease", category: "procedures", icon: "Spline",
+    thumb: "/images/blog/peyronies-disease-symptoms-causes-and-treatments.webp",
     summary: "Find effective Peyronie's disease treatment in Bangalore at Fortius Health Clinic. Our team offers advanced therapies and personalized care for Peyronie's disease.",
     keywords: ["curve", "bend", "curvature", "lump", "plaque"],
   },
   {
     slug: "priapism", legacy: "priapism", name: "Priapism", category: "procedures", icon: "Siren",
+    thumb: "/images/blog/why-do-guys-feel-bad-after-ejaculating.webp",
     summary: "Fortius Health Clinic specializes in effective priapism treatment. Our experienced team offers personalized care and advanced therapies to address this condition.",
     keywords: ["prolonged erection", "painful erection", "emergency"],
   },
@@ -110,11 +120,13 @@ const meta: Meta[] = [
   },
   {
     slug: "porn-addiction", legacy: "porn-addiction", name: "Porn Addiction", category: "wellbeing", icon: "MonitorX",
+    thumb: "/images/blog/how-to-quit-pornography-addiction.webp",
     summary: "Get in touch with us for pornography addiction withdrawal in Bangalore with expert support and guidance at Fortius Health Clinic.",
     keywords: ["pornography", "habit", "compulsive", "masturbation"],
   },
   {
     slug: "std", legacy: "std", name: "STD", category: "wellbeing", icon: "ShieldPlus",
+    thumb: "/images/blog/stds-that-cause-itching.webp",
     summary: "Find the top STD doctors in Bangalore who provide expert care and support for sexually transmitted diseases. Book an appointment with the best STD specialists in Bangalore.",
     keywords: ["sti", "infection", "discharge", "itching", "sores", "sexually transmitted"],
   },

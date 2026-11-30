@@ -92,7 +92,7 @@ export function CareFinder() {
   const q = step >= 2 && !done ? questions[step - 2] : null;
 
   return (
-    <section id="care-finder" className="relative overflow-hidden bg-block py-14 text-ink lg:py-16">
+    <section id="care-finder" className="relative overflow-hidden bg-white py-14 text-ink lg:py-16">
       <div className="container-x relative grid gap-14 lg:grid-cols-[0.8fr_1.2fr]">
         <div>
           <span className="eyebrow">Private self-check</span>
@@ -102,7 +102,7 @@ export function CareFinder() {
           <p className="mt-5 text-lg leading-relaxed text-ink-soft">
             Many men find it hard to put a concern into words. Answer five quick questions and we’ll point you to the right treatment and what to expect.
           </p>
-          <p className="mt-8 inline-flex items-center gap-2 rounded-md bg-white/60 px-4 py-2 text-sm text-ink-soft">
+          <p className="mt-8 inline-flex items-center gap-2 rounded-md bg-cream px-4 py-2 text-sm text-ink-soft">
             <Lock className="size-4 text-lime-700" /> Private: runs in your browser, nothing is stored or sent.
           </p>
 
@@ -118,7 +118,7 @@ export function CareFinder() {
           </ol>
         </div>
 
-        <div className="relative min-h-[32rem] overflow-hidden rounded-xl border border-ink/10 bg-white/70 p-6 sm:p-10">
+        <div className="relative min-h-[32rem] overflow-hidden rounded-xl border border-line bg-cream p-6 sm:p-10">
           {/* progress */}
           <div className="absolute inset-x-0 top-0 h-1.5 bg-ink/5">
             <motion.div className="h-full bg-lime" animate={{ width: `${(Math.min(step, TOTAL) / TOTAL) * 100}%` }} transition={{ type: "spring", stiffness: 120, damping: 22 }} />
@@ -189,7 +189,7 @@ export function CareFinder() {
                 <div className="mt-5 flex items-center gap-4">
                   <motion.span initial={{ scale: 0, rotate: -30 }} animate={{ scale: 1, rotate: 0 }} transition={{ type: "spring", stiffness: 240, damping: 14, delay: 0.1 }} className="grid size-16 place-items-center rounded-lg bg-lime text-white"><Icon name={result.icon} className="size-7" /></motion.span>
                   <div>
-                    <p className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">{categories.find((c) => c.id === result.category)?.label}</p>
+                    <p className="text-xs font-bold tracking-[0.14em] text-ink uppercase">{categories.find((c) => c.id === result.category)?.label}</p>
                     <h3 className="h-display text-3xl sm:text-4xl">{result.name}</h3>
                   </div>
                 </div>
@@ -207,9 +207,9 @@ export function CareFinder() {
                   {pick?.urgent ? (
                     <a href={`tel:${site.phone.tel}`} className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-bold text-ink"><Phone className="size-4" /> Call {site.phone.display}</a>
                   ) : (
-                    <button type="button" onClick={() => open({ concern: result.slug })} className="inline-flex h-12 items-center gap-2 rounded-md bg-lime px-6 font-bold text-white transition hover:bg-lime-700"><CalendarCheck className="size-4" /> Book a private consultation</button>
+                    <button type="button" onClick={() => open({ concern: result.slug })} className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-bold text-ink transition hover:bg-orange-500"><CalendarCheck className="size-4" /> Book a private consultation</button>
                   )}
-                  <Link href={`/treatments/${result.slug}`} className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/20 px-6 font-semibold transition hover:border-lime hover:text-lime-700">About {result.name} <ArrowRight className="size-4" /></Link>
+                  <Link href={`/treatments/${result.slug}`} className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/20 px-6 font-semibold transition hover:border-lime hover:underline">About {result.name} <ArrowRight className="size-4" /></Link>
                 </div>
                 <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-ink/10 pt-6 text-sm text-muted">
                   <p>This is a guide, not a diagnosis. Our doctors will assess you in person.</p>

@@ -46,12 +46,12 @@ export function Header() {
   return (
     <>
       {/* Top info bar */}
-      <div className="hidden bg-lime-700 text-[0.8rem] text-white/90 lg:block">
+      <div className="hidden border-b border-line bg-block text-[0.8rem] text-ink lg:block">
         <div className="container-x flex h-10 items-center justify-between">
           <p>Confidential men’s sexual health care · Richards Town &amp; HSR Layout, Bangalore</p>
           <div className="flex items-center gap-6">
-            <a href={`mailto:${site.emails[0]}`} className="transition hover:text-white">{site.emails[0]}</a>
-            <a href={`tel:${site.phone.tel}`} className="flex items-center gap-1.5 font-semibold text-white transition hover:text-orange"><Phone className="size-3.5" /> {site.phone.display}</a>
+            <a href={`mailto:${site.emails[0]}`} className="transition hover:underline">{site.emails[0]}</a>
+            <a href={`tel:${site.phone.tel}`} className="flex items-center gap-1.5 font-semibold text-ink transition hover:underline"><Phone className="size-3.5" /> {site.phone.display}</a>
           </div>
         </div>
       </div>
@@ -63,9 +63,9 @@ export function Header() {
         onMouseLeave={() => setMenu(null)}
       >
         <div className={cn("border-b transition-colors duration-300", scrolled || menu || pathname !== "/" ? "border-line bg-white" : "border-transparent bg-transparent")}>
-        <div className="container-x flex h-[4.5rem] items-center gap-4">
+        <div className="container-x flex h-[5rem] items-center gap-4 lg:h-[5.5rem]">
           <Link href="/" className="relative shrink-0" aria-label="Fortius Health Clinic — home">
-            <Image src="/images/brand/logo.png" alt="Fortius Health Clinic" width={176} height={82} priority className="h-14 w-auto" />
+            <Image src="/images/brand/logo.png" alt="Fortius Health Clinic" width={176} height={82} priority className="h-[3.75rem] w-auto lg:h-[4.5rem]" />
           </Link>
 
           <nav className="ml-auto hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -112,10 +112,10 @@ export function Header() {
               <span className="hidden xl:inline">Search</span>
               <kbd className="hidden rounded-md bg-mist px-1.5 py-0.5 text-[0.7rem] font-semibold xl:inline">⌘K</kbd>
             </button>
-            <button onClick={() => booking.open()} className="hidden h-11 items-center gap-2 rounded-md bg-lime-700 px-5 text-sm font-semibold whitespace-nowrap text-white transition hover:bg-lime hover:text-white sm:flex">
+            <button onClick={() => booking.open()} className="hidden h-11 items-center gap-2 rounded-md bg-orange px-5 text-sm font-semibold whitespace-nowrap text-ink transition hover:bg-orange-500 sm:flex">
               <CalendarCheck className="size-4" /> <span>Book<span className="lg:max-xl:hidden"> an Appointment</span></span>
             </button>
-            <button onClick={() => setMobile(true)} className="grid size-11 place-items-center rounded-full bg-lime-700 text-white lg:hidden" aria-label="Open menu">
+            <button onClick={() => setMobile(true)} className="grid size-11 place-items-center rounded-full bg-orange text-ink lg:hidden" aria-label="Open menu">
               <Menu className="size-5" />
             </button>
           </div>
@@ -135,7 +135,7 @@ export function Header() {
               <div className="container-x grid grid-cols-4 gap-8 border-b border-line bg-white py-8 shadow-lift">
                 {categories.map((c) => (
                   <div key={c.id}>
-                    <p className="text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">{c.label}</p>
+                    <p className="text-xs font-bold tracking-[0.14em] text-ink uppercase">{c.label}</p>
                     <p className="mt-1 text-xs text-muted">{c.blurb}</p>
                     <ul className="mt-4 grid gap-1">
                       {treatments.filter((t) => t.category === c.id).map((t) => (
@@ -159,7 +159,7 @@ export function Header() {
       <AnimatePresence>
         {mobile && (
           <motion.div
-            className="fixed inset-0 z-[70] flex flex-col bg-block text-ink lg:hidden"
+            className="fixed inset-0 z-[70] flex flex-col bg-white text-ink lg:hidden"
             initial={{ clipPath: "circle(0% at calc(100% - 2.5rem) 2.5rem)" }}
             animate={{ clipPath: "circle(150% at calc(100% - 2.5rem) 2.5rem)" }}
             exit={{ clipPath: "circle(0% at calc(100% - 2.5rem) 2.5rem)" }}
@@ -185,13 +185,13 @@ export function Header() {
                 ))}
                 <Link href="/blog" className="h-display flex items-center justify-between border-b border-ink/10 py-4 text-3xl">Blog <ArrowRight className="size-5 text-lime-700" /></Link>
               </nav>
-              <p className="mt-8 text-xs font-bold tracking-[0.14em] text-lime-700 uppercase">Popular treatments</p>
+              <p className="mt-8 text-xs font-bold tracking-[0.14em] text-ink uppercase">Popular treatments</p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {treatments.slice(0, 8).map((t) => (
                   <Link key={t.slug} href={`/treatments/${t.slug}`} className="rounded-md border border-ink/15 px-3.5 py-2 text-sm">{t.name}</Link>
                 ))}
               </div>
-              <button onClick={() => { setMobile(false); booking.open(); }} className="mt-8 flex h-14 w-full items-center justify-center gap-2 rounded-md bg-lime font-bold text-white">
+              <button onClick={() => { setMobile(false); booking.open(); }} className="mt-8 flex h-14 w-full items-center justify-center gap-2 rounded-md bg-orange font-bold text-ink">
                 <CalendarCheck className="size-5" /> Book an Appointment
               </button>
             </div>

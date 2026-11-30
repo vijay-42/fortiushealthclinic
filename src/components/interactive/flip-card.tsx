@@ -37,7 +37,7 @@ export function FlipCard({ slug, name, category, icon, image, summary }: Props) 
             <span className="flex items-center gap-3">
               <span className="grid size-11 shrink-0 place-items-center rounded-md bg-lime-50 text-lime-700"><Icon name={icon} className="size-5" /></span>
               <span>
-                <span className="block text-[0.7rem] font-bold tracking-[0.14em] text-orange-600 uppercase">{category}</span>
+                <span className="block text-[0.7rem] font-bold tracking-[0.14em] text-ink uppercase">{category}</span>
                 <span className="h-display block text-xl leading-tight">{name}</span>
               </span>
             </span>
@@ -53,10 +53,10 @@ export function FlipCard({ slug, name, category, icon, image, summary }: Props) 
           <h3 className="h-display mt-5 text-2xl">{name}</h3>
           <p className="mt-3 line-clamp-6 text-[0.95rem] leading-relaxed text-ink-soft">{summary}</p>
           <div className="mt-auto flex flex-wrap gap-2 pt-5">
-            <button type="button" onClick={() => open({ concern: slug })} className="inline-flex h-11 items-center gap-2 rounded-md bg-lime-700 px-4 text-sm font-semibold text-white transition hover:bg-lime-800">
+            <button type="button" onClick={() => open({ concern: slug })} className="inline-flex h-11 items-center gap-2 rounded-md bg-orange px-4 text-sm font-semibold text-ink transition hover:bg-orange-500">
               <CalendarCheck className="size-4" /> Book
             </button>
-            <Link href={`/treatments/${slug}`} className="inline-flex h-11 items-center gap-2 rounded-md border border-ink/20 bg-white px-4 text-sm font-semibold transition hover:border-lime-700 hover:text-lime-700">
+            <Link href={`/treatments/${slug}`} className="inline-flex h-11 items-center gap-2 rounded-md border border-ink/20 bg-white px-4 text-sm font-semibold transition hover:border-lime-700 hover:underline">
               Learn more <ArrowRight className="size-4" />
             </Link>
           </div>
