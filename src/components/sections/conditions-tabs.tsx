@@ -16,8 +16,8 @@ export function ConditionsTabs() {
     <section className="pt-10 pb-14 lg:pt-12 lg:pb-16">
       <div className="container-x">
         <div>
-          <SectionHeading eyebrow={conditionsShowcase.eyebrow} title={<>Treatment options, <span className="text-accent">tailored to you</span></>} titleClassName="lg:whitespace-nowrap" />
-          <p className="mt-4 max-w-5xl leading-relaxed text-muted lg:text-lg">{conditionsShowcase.text}</p>
+          <SectionHeading titleClassName="mt-0" title={<>Personalised Sexual Health Treatments <span className="text-accent">Designed Around You</span></>} />
+          <p className="mt-4 max-w-5xl leading-relaxed text-muted lg:text-lg">At Fortius, we focus on understanding your individual concerns and providing personalised sexual healthcare solutions. With expert medical guidance, advanced diagnostic technologies, and tailored treatment approaches, we aim to support your sexual health and overall well-being in a confidential and comfortable environment.</p>
         </div>
 
         <div role="tablist" aria-label="Conditions" className="no-scrollbar mt-8 flex w-fit max-w-full gap-1 overflow-x-auto rounded-lg border border-line bg-cream p-1.5">

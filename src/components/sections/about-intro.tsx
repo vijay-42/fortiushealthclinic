@@ -1,6 +1,6 @@
-import { ArrowRight, Quote } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Image from "next/image";
-import { about, doctor, site } from "@/content/site";
+import { doctor, site } from "@/content/site";
 import { Reveal } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
 import { ImageReveal } from "@/components/ui/fx";
@@ -10,14 +10,9 @@ export function AboutIntro() {
     <section className="relative pt-12 pb-14 lg:pt-16 lg:pb-16">
       <div className="container-x grid items-center gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
         <Reveal className="relative">
-          <ImageReveal className="relative aspect-[5/4] rounded-xl">
+          <ImageReveal className="relative aspect-[5/4] rounded-xl lg:aspect-square">
             <Image src={doctor.awardImage} alt="Dr. Mujahid Jameel receiving the Pride of Nation award" fill sizes="(min-width:1024px) 45vw, 90vw" className="object-cover object-[50%_25%]" />
           </ImageReveal>
-          <div className="mt-4 rounded-xl bg-block p-5 text-ink sm:p-6">
-            <Quote className="size-6 text-lime-700" />
-            <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-soft">{about.quote}</p>
-            <p className="h-display mt-2 text-lg text-ink">{doctor.name}</p>
-          </div>
         </Reveal>
 
         <div>

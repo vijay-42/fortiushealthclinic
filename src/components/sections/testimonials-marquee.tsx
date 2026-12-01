@@ -9,7 +9,7 @@ export function TestimonialsMarquee() {
   return (
     <section className="relative overflow-hidden bg-white py-16 text-ink lg:py-20">
       <div className="container-x relative flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
-        <SectionHeading eyebrow="Testimonial" title={<>What patients say <span className="text-accent">about Fortius</span></>} className="max-w-none" titleClassName="lg:whitespace-nowrap" />
+        <SectionHeading title={<>Real experiences from <span className="text-accent">Fortius patients</span></>} className="max-w-none" titleClassName="lg:whitespace-nowrap" />
         <Button href="/testimonials" variant="light">Read all stories <ArrowRight className="size-4" /></Button>
       </div>
       <div className="relative mt-10">

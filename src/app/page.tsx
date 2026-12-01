@@ -10,7 +10,6 @@ import { ServicesStrip } from "@/components/sections/services-strip";
 import { TestimonialsMarquee } from "@/components/sections/testimonials-marquee";
 import { BlogGrid } from "@/components/sections/blog-grid";
 import { FaqEnquiry } from "@/components/sections/faq-enquiry";
-import { Branches } from "@/components/sections/branches";
 
 export default function Home() {
   return (
@@ -25,7 +24,6 @@ export default function Home() {
       <DoctorSpotlight />
       <TestimonialsMarquee />
       <BlogGrid />
-      <Branches />
       <FaqEnquiry faqs={homeFaqs} />
     </>
   );

@@ -12,7 +12,7 @@ export function BlogGrid() {
     <section className="py-14 lg:py-16">
       <div className="container-x">
         <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-end">
-          <SectionHeading eyebrow="Latest news" title={<>Browse our <span className="text-accent">articles</span></>} />
+          <SectionHeading title="Latest Articles on Men’s Sexual Health & Skin Care" className="max-w-3xl" titleClassName="mt-0 text-3xl leading-tight sm:text-4xl" />
           <Button href="/blog" variant="outline">View all articles <ArrowRight className="size-4" /></Button>
         </div>
         <Stagger className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

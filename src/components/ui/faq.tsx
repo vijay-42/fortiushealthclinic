@@ -6,15 +6,15 @@ import { useId, useState } from "react";
 import type { Faq } from "@/content/site";
 import { cn } from "@/lib/utils";
 
-export function FaqList({ faqs, dark = false }: { faqs: Faq[]; dark?: boolean }) {
+export function FaqList({ faqs, dark = false, grid = false }: { faqs: Faq[]; dark?: boolean; grid?: boolean }) {
   const [open, setOpen] = useState<number | null>(0);
   const id = useId();
   return (
-    <div className={cn("divide-y rounded-lg border", dark ? "divide-white/10 border-white/10 bg-white/5" : "divide-line border-line bg-white")}>
+    <div className={cn(grid ? "grid items-start gap-4 md:grid-cols-2" : "divide-y rounded-lg border", !grid && (dark ? "divide-white/10 border-white/10 bg-white/5" : "divide-line border-line bg-white"))}>
       {faqs.map((f, i) => {
         const isOpen = open === i;
         return (
-          <div key={f.q}>
+          <div key={f.q} className={cn(grid && "rounded-lg border", grid && (dark ? "border-white/10 bg-white/5" : "border-line bg-white"))}>
             <h3>
               <button
                 type="button"

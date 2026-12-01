@@ -92,11 +92,8 @@ export function CareFinder() {
   return (
     <section id="care-finder" className="relative overflow-hidden bg-white py-14 text-ink lg:py-16">
       <div className="container-x relative">
-        <h2 className="h-display mx-auto max-w-4xl text-center text-3xl leading-[1.1] sm:text-4xl lg:text-5xl">
-          Focused Treatments for Men’s <span className="text-accent">Sexual &amp; Skin Wellness</span>
-        </h2>
 
-        <div className="relative mt-10 min-h-[22rem] overflow-hidden rounded-xl border border-line bg-cream p-6 sm:p-10">
+        <div className="relative min-h-[22rem] overflow-hidden rounded-xl border border-line bg-cream p-6 sm:p-10">
           {/* progress */}
           <div className="absolute inset-x-0 top-0 h-1.5 bg-ink/5">
             <motion.div className="h-full bg-lime" animate={{ width: `${(Math.min(step, TOTAL) / TOTAL) * 100}%` }} transition={{ type: "spring", stiffness: 120, damping: 22 }} />
@@ -105,8 +102,7 @@ export function CareFinder() {
           <AnimatePresence mode="wait">
             {step === 0 && (
               <motion.div key="cats" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 0.35 }}>
-                <p className="text-sm font-semibold text-muted">Question 1 of {TOTAL}</p>
-                <h3 className="h-display mt-2 text-3xl">What would you like help with?</h3>
+                <h2 className="h-display text-3xl leading-[1.1] sm:text-4xl lg:whitespace-nowrap">Focused Treatments for Men’s <span className="text-accent">Sexual &amp; Skin Wellness</span></h2>
                 <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                   {categories.map((c, i) => (
                     <motion.button key={c.id} type="button" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.06 }} whileTap={{ scale: 0.97 }}

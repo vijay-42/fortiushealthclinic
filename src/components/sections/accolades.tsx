@@ -1,4 +1,4 @@
-import { Award, Trophy } from "lucide-react";
+import { Award } from "lucide-react";
 import Image from "next/image";
 import { accolade, certificates } from "@/content/site";
 import { Reveal } from "@/components/ui/reveal";
@@ -10,8 +10,7 @@ export function Accolades() {
   return (
     <section className="relative overflow-hidden pt-8 pb-14 lg:pt-10 lg:pb-16">
       <Reveal className="container-x">
-        <span className="eyebrow"><Trophy className="size-3.5" /> {accolade.eyebrow}</span>
-        <h2 className="h-display mt-5 text-4xl leading-[1.05] sm:text-5xl lg:whitespace-nowrap lg:text-[3.4rem]">
+        <h2 className="h-display text-4xl leading-[1.05] sm:text-5xl lg:whitespace-nowrap lg:text-[3.4rem]">
           Most Trusted <span className="text-accent">Sexologist</span> of the Year
         </h2>
       </Reveal>

@@ -36,12 +36,12 @@ export function DoctorSpotlight({ showTeam = true }: { showTeam?: boolean }) {
 
         {showTeam && (
           <div className="mt-28">
-            <Reveal className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <Reveal className="grid gap-4 lg:grid-cols-[1.5fr_1fr] lg:items-end lg:gap-14">
               <div>
                 <span className="eyebrow">Our team</span>
-                <h3 className="h-display mt-4 text-4xl sm:text-5xl">Best Counselor Teams</h3>
+                <h3 className="h-display mt-4 text-3xl leading-[1.1] sm:text-4xl lg:text-[2.75rem]">Meet Our Experienced <span className="text-accent">Sexologist Doctors in Bangalore</span></h3>
               </div>
-              <p className="max-w-md text-muted">Qualified Doctors for your service always, in order to make your process success.</p>
+              <p className="leading-relaxed text-muted lg:pb-1.5">Meet our dedicated team of sexual health specialists committed to providing confidential consultations, personalised treatment and comprehensive sexual healthcare.</p>
             </Reveal>
             <Stagger className="mt-10 grid gap-5 sm:grid-cols-3">
               {team.map((m) => (
