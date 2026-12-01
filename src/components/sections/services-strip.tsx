@@ -7,15 +7,21 @@ import { Reveal, RevealItem, Stagger } from "@/components/ui/reveal";
 
 const tints = ["bg-cream text-lime-700", "bg-block text-lime-800", "bg-mist text-lime-700"];
 
-/** Compact picture grid of every treatment, shown right after the home banner. */
+/** The few headline treatments shown on the home page; the rest live on /treatments. */
+const featured = ["erectile-dysfunction", "premature-ejaculation", "low-testosterone", "male-infertility", "couple-problems"];
+const shown = featured.map((slug) => treatments.find((t) => t.slug === slug)).filter((t) => t !== undefined);
+
+/** Compact picture row of the main treatments, shown right after the home banner. */
 export function ServicesStrip() {
   return (
     <section className="pt-12 pb-6 lg:pt-14 lg:pb-8">
       <div className="container-x">
         <Reveal className="flex flex-wrap items-end justify-between gap-3">
-          <div>
-            <h2 className="h-display text-3xl sm:text-4xl">Services</h2>
-            <p className="mt-2 text-muted sm:text-lg">The care we provide to our patients, privately and with respect.</p>
+          <div className="max-w-4xl">
+            <h2 className="h-display text-3xl leading-tight sm:text-4xl">Male Sexual Health Services at Fortius Health Clinic – Trusted Sexologist in Bangalore</h2>
+            <p className="mt-4 leading-relaxed text-muted sm:text-lg">
+              At Fortius Health Clinic, we understand the impact of male sexual health concerns on overall well-being. Our experienced team, including a trusted sexologist in Bangalore, provides personalized care for conditions such as erectile dysfunction, premature ejaculation, and male infertility. As a dedicated sexual health clinic in Bangalore, we focus on comprehensive assessments, holistic care, and tailored solutions. Our goal is to provide effective sexual health treatment in Bangalore, helping you restore confidence, improve sexual wellness, and enhance your quality of life through compassionate, patient-focused care.
+            </p>
           </div>
           <Link href="/treatments" className="group inline-flex items-center gap-2 font-semibold text-ink">
             View all <ArrowRight className="size-4 transition group-hover:translate-x-1" />
@@ -23,7 +29,7 @@ export function ServicesStrip() {
         </Reveal>
 
         <Stagger className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">
-          {treatments.map((t, i) => (
+          {shown.map((t, i) => (
             <RevealItem key={t.slug}>
               <Link href={`/treatments/${t.slug}`} className="group block h-full rounded-xl bg-white p-2 shadow-soft ring-1 ring-line transition hover:-translate-y-1 hover:shadow-lift hover:ring-lime-200">
                 <span className={`relative grid aspect-[4/3] place-items-center overflow-hidden rounded-lg ${t.image ? "bg-mist" : tints[i % tints.length]}`}>

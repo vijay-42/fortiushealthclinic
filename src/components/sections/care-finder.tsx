@@ -1,14 +1,13 @@
 "use client";
 
 import { AnimatePresence, motion } from "motion/react";
-import { AlertTriangle, ArrowLeft, ArrowRight, CalendarCheck, Check, Lock, Phone, RotateCcw } from "lucide-react";
+import { AlertTriangle, ArrowLeft, ArrowRight, CalendarCheck, Check, Phone, RotateCcw } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { site } from "@/content/site";
 import { categories, treatments, type CategoryId } from "@/content/treatments";
 import { Icon } from "@/components/ui/icon";
 import { useBooking } from "@/components/interactive/booking";
-import { cn } from "@/lib/utils";
 
 const symptoms: Record<CategoryId, { text: string; slug: string; urgent?: boolean }[]> = {
   performance: [
@@ -69,7 +68,6 @@ const questions: Q[] = [
   },
 ];
 
-const stepLabels = ["Choose an area", "What you’re experiencing", "How long", "How often", "Previous treatment"];
 const TOTAL = 5;
 
 export function CareFinder() {
@@ -93,32 +91,12 @@ export function CareFinder() {
 
   return (
     <section id="care-finder" className="relative overflow-hidden bg-white py-14 text-ink lg:py-16">
-      <div className="container-x relative grid gap-14 lg:grid-cols-[0.8fr_1.2fr]">
-        <div>
-          <span className="eyebrow">Private self-check</span>
-          <h2 className="h-display mt-5 text-4xl leading-[1.05] sm:text-5xl lg:text-[3.5rem]">
-            Not sure where to start? <span className="text-accent">Take the 1-minute check.</span>
-          </h2>
-          <p className="mt-5 text-lg leading-relaxed text-ink-soft">
-            Many men find it hard to put a concern into words. Answer five quick questions and we’ll point you to the right treatment and what to expect.
-          </p>
-          <p className="mt-8 inline-flex items-center gap-2 rounded-md bg-cream px-4 py-2 text-sm text-ink-soft">
-            <Lock className="size-4 text-lime-700" /> Private: runs in your browser, nothing is stored or sent.
-          </p>
+      <div className="container-x relative">
+        <h2 className="h-display mx-auto max-w-4xl text-center text-3xl leading-[1.1] sm:text-4xl lg:text-5xl">
+          Focused Treatments for Men’s <span className="text-accent">Sexual &amp; Skin Wellness</span>
+        </h2>
 
-          <ol className="mt-10 hidden gap-4 lg:grid">
-            {stepLabels.map((s, i) => (
-              <li key={s} className={cn("flex items-center gap-4 transition-opacity duration-500", step >= i ? "opacity-100" : "opacity-40")}>
-                <span className={cn("grid size-9 place-items-center rounded-full text-sm font-bold transition-colors duration-500", step > i ? "bg-lime text-white" : step === i ? "bg-white text-ink ring-2 ring-lime" : "bg-white/70")}>
-                  {step > i ? <Check className="size-4" strokeWidth={3} /> : i + 1}
-                </span>
-                <span className="font-semibold">{s}</span>
-              </li>
-            ))}
-          </ol>
-        </div>
-
-        <div className="relative min-h-[32rem] overflow-hidden rounded-xl border border-line bg-cream p-6 sm:p-10">
+        <div className="relative mt-10 min-h-[22rem] overflow-hidden rounded-xl border border-line bg-cream p-6 sm:p-10">
           {/* progress */}
           <div className="absolute inset-x-0 top-0 h-1.5 bg-ink/5">
             <motion.div className="h-full bg-lime" animate={{ width: `${(Math.min(step, TOTAL) / TOTAL) * 100}%` }} transition={{ type: "spring", stiffness: 120, damping: 22 }} />
@@ -129,7 +107,7 @@ export function CareFinder() {
               <motion.div key="cats" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 0.35 }}>
                 <p className="text-sm font-semibold text-muted">Question 1 of {TOTAL}</p>
                 <h3 className="h-display mt-2 text-3xl">What would you like help with?</h3>
-                <div className="mt-8 grid gap-4 sm:grid-cols-2">
+                <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
                   {categories.map((c, i) => (
                     <motion.button key={c.id} type="button" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: i * 0.06 }} whileTap={{ scale: 0.97 }}
                       onClick={() => setCat(c.id)}

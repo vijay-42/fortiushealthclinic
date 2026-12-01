@@ -15,9 +15,9 @@ export function ConditionsTabs() {
   return (
     <section className="pt-10 pb-14 lg:pt-12 lg:pb-16">
       <div className="container-x">
-        <div className="grid items-end gap-4 lg:grid-cols-[auto_1fr] lg:gap-14">
+        <div>
           <SectionHeading eyebrow={conditionsShowcase.eyebrow} title={<>Treatment options, <span className="text-accent">tailored to you</span></>} titleClassName="lg:whitespace-nowrap" />
-          <p className="leading-relaxed text-muted lg:pb-1.5 lg:text-lg">{conditionsShowcase.text}</p>
+          <p className="mt-4 max-w-5xl leading-relaxed text-muted lg:text-lg">{conditionsShowcase.text}</p>
         </div>
 
         <div role="tablist" aria-label="Conditions" className="no-scrollbar mt-8 flex w-fit max-w-full gap-1 overflow-x-auto rounded-lg border border-line bg-cream p-1.5">

@@ -1,50 +1,34 @@
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/content/site";
 import { treatments } from "@/content/treatments";
 import { SocialIcon } from "@/components/ui/social-icon";
-import { BookButton } from "@/components/interactive/booking";
+import { EnquiryForm } from "@/components/interactive/enquiry-form";
 
 export function Footer() {
   return (
-    <footer className="relative mt-24 overflow-hidden border-t border-line bg-white text-ink">
+    <footer className="relative overflow-hidden border-t border-line bg-white text-ink">
 
-      {/* CTA band */}
-      <div className="container-x relative">
-        <div className="flex flex-col items-start justify-between gap-8 border-b border-ink/10 py-16 lg:flex-row lg:items-end">
-          <h2 className="h-display max-w-3xl text-4xl leading-[1.05] sm:text-6xl">
-            Ready to get started <span className="text-accent">with Fortius?</span>
-          </h2>
-          <div className="flex flex-wrap gap-3">
-            <BookButton className="inline-flex h-14 items-center gap-2 rounded-md bg-orange px-7 font-bold text-ink transition hover:bg-orange-500">
-              Book an Appointment <ArrowUpRight className="size-5" />
-            </BookButton>
-            <a href={`tel:${site.phone.tel}`} className="inline-flex h-14 items-center gap-2 rounded-md border border-ink/20 px-7 font-semibold transition hover:border-lime hover:underline">
-              <Phone className="size-4" /> {site.phone.display}
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div className="container-x relative grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1.3fr_1.3fr]">
-        <div>
-          <span className="inline-block rounded-lg bg-white px-4 py-3">
+      <div className="container-x relative grid gap-12 py-14 lg:grid-cols-[1.45fr_1fr] lg:gap-16">
+      <div className="grid content-start gap-10 sm:grid-cols-3">
+        <div className="sm:col-span-3">
+          <div className="flex flex-wrap items-center justify-between gap-5">
             <Image src="/images/brand/logo.png" alt="Fortius Health Clinic" width={176} height={82} className="h-14 w-auto" />
-          </span>
-          <p className="mt-6 max-w-sm text-sm leading-relaxed text-muted">{site.footerBlurb}</p>
-          <div className="mt-6 flex gap-2">
-            {site.socials.map((s) => (
-              <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="grid size-11 place-items-center rounded-full bg-block transition hover:-translate-y-0.5 hover:bg-lime hover:text-white">
-                <SocialIcon name={s.name} className="size-4" />
-              </a>
-            ))}
+            <div className="flex gap-2">
+              {site.socials.map((s) => (
+                <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} className="grid size-10 place-items-center rounded-full bg-block transition hover:-translate-y-0.5 hover:bg-lime hover:text-white">
+                  <SocialIcon name={s.name} className="size-4" />
+                </a>
+              ))}
+            </div>
           </div>
+          <p className="mt-6 text-sm leading-relaxed text-muted">{site.footerBlurb}</p>
         </div>
 
         <div>
           <h3 className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Site Map</h3>
-          <ul className="mt-5 grid gap-3 text-ink-soft">
+          <ul className="mt-5 grid gap-2.5 text-sm text-ink-soft">
             {[["Home", "/"], ["About Us", "/about"], ["Our Doctors", "/doctors"], ["Treatments", "/treatments"], ["Gallery", "/gallery"], ["Awards", "/awards"], ["Testimonials", "/testimonials"], ["Contact", "/contact"]].map(([l, h]) => (
               <li key={h}><Link href={h} className="transition hover:underline">{l}</Link></li>
             ))}
@@ -54,7 +38,7 @@ export function Footer() {
 
         <div>
           <h3 className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Services</h3>
-          <ul className="mt-5 grid grid-cols-1 gap-3 text-ink-soft">
+          <ul className="mt-5 grid gap-2.5 text-sm text-ink-soft">
             {treatments.filter((t) => ["erectile-dysfunction", "infertility-azoospermia", "couple-problems", "male-infertility", "sperm-count", "sperm-motility", "premature-ejaculation"].includes(t.slug)).map((t) => (
               <li key={t.slug}><Link href={`/treatments/${t.slug}`} className="transition hover:underline">{t.name}</Link></li>
             ))}
@@ -75,6 +59,13 @@ export function Footer() {
               <span className="grid">{site.emails.map((e) => <a key={e} href={`mailto:${e}`} className="transition hover:underline">{e}</a>)}</span>
             </li>
           </ul>
+        </div>
+      </div>
+
+        <div id="enquiry" className="scroll-mt-28 self-start rounded-xl border border-line bg-white p-6 shadow-soft sm:p-8">
+          <p className="text-xs font-bold tracking-[0.14em] text-ink uppercase">Enquiry form</p>
+          <h2 className="h-display mt-1 text-2xl sm:text-3xl">Ready to get started with Fortius</h2>
+          <div className="mt-6"><EnquiryForm source="footer-enquiry" /></div>
         </div>
       </div>
 
