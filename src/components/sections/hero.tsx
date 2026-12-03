@@ -14,7 +14,7 @@ const trust = [
   { icon: Award, label: "Award-winning sexologist" },
   { icon: Users, label: "10,000+ patients treated" },
   { icon: Globe2, label: "Patients from 10+ countries" },
-  { icon: MapPin, label: "Richards Town & HSR Layout" },
+  { icon: MapPin, label: "Richards Town, Bangalore" },
   { icon: HeartPulse, label: "Personalised treatment plans" },
   { icon: ShieldCheck, label: "Safe, evidence-based care" },
 ];
@@ -31,7 +31,7 @@ const slides: Slide[] = [
   {
     src: "/images/team/reception-team.png", alt: "The Fortius care team at reception",
     eyebrow: "Our clinics", title: "A modern clinic with", accent: "a caring team", short: "Our clinics",
-    text: "Two discreet clinics in Richards Town and HSR Layout, Bangalore, designed around your comfort and privacy.",
+    text: "A discreet clinic in Richards Town, Bangalore, designed around your comfort and privacy.",
     link: { label: "About Fortius", href: "/about" },
   },
   {

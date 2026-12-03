@@ -39,7 +39,6 @@ const clinicSchema = {
   medicalSpecialty: ["Urologic", "Sexual health"],
   address: { "@type": "PostalAddress", streetAddress: "#7/5, Clarke Road, Richards Town", addressLocality: "Bangalore", postalCode: "560005", addressRegion: "Karnataka", addressCountry: "IN" },
   geo: { "@type": "GeoCoordinates", latitude: 13.0048263, longitude: 77.617135 },
-  department: [{ "@type": "MedicalClinic", name: `${site.name} — HSR Layout`, telephone: "+919686759649", address: { "@type": "PostalAddress", streetAddress: "No.133/1, 10th main, 14th cross, 6th sector, HSR Layout", addressLocality: "Bangalore", postalCode: "560102", addressCountry: "IN" } }],
   founder: { "@type": "Physician", name: doctor.name, description: doctor.credentials },
   sameAs: site.socials.map((s) => s.href),
 };

@@ -131,7 +131,7 @@ export default async function TreatmentPage({ params }: PageProps<"/treatments/[
           {/* Inline CTA */}
           <Reveal className="relative my-14 overflow-hidden rounded-xl bg-block p-8 text-ink sm:p-10">
             <p className="h-display relative text-3xl">Get free counselling from Fortius health clinic experts.</p>
-            <p className="relative mt-3 text-ink-soft">Confidential consultation for {t.name.toLowerCase()} at Richards Town or HSR Layout.</p>
+            <p className="relative mt-3 text-ink-soft">Confidential consultation for {t.name.toLowerCase()} at our Richards Town clinic, Bangalore.</p>
             <div className="relative mt-6 flex flex-wrap gap-3">
               <BookButton concern={t.slug} className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-bold text-ink">Book now <ArrowRight className="size-4" /></BookButton>
               <a href={`tel:${site.phone.tel}`} className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/20 px-6 font-semibold"><Phone className="size-4" /> {site.phone.display}</a>

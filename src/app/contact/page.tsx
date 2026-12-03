@@ -6,7 +6,7 @@ import { Branches } from "@/components/sections/branches";
 import { EnquiryForm } from "@/components/interactive/enquiry-form";
 import { Reveal } from "@/components/ui/reveal";
 
-export const metadata: Metadata = { title: "Contact — Famous Sexologist in Bangalore, Dr. Mujahid Jameel", description: "Contact Fortius Health Clinic — Clarke Road, Richards Town and HSR Layout, Bangalore. Call +91 99008 48660 or book online.", alternates: { canonical: "/contact" } };
+export const metadata: Metadata = { title: "Contact — Famous Sexologist in Bangalore, Dr. Mujahid Jameel", description: "Contact Fortius Health Clinic — Clarke Road, Richards Town, Bangalore. Call +91 99008 48660 or book online.", alternates: { canonical: "/contact" } };
 
 export default function ContactPage() {
   return (

@@ -85,7 +85,7 @@ export default async function BlogPostPage({ params }: PageProps<"/blog/[slug]">
 
           <div className="mt-10 rounded-xl bg-block p-8 sm:p-10">
             <p className="h-display text-3xl">Have a question about this?</p>
-            <p className="mt-3 text-ink-soft">Speak to {doctor.name} in complete confidence at Richards Town or HSR Layout, Bangalore.</p>
+            <p className="mt-3 text-ink-soft">Speak to {doctor.name} in complete confidence at our Richards Town clinic, Bangalore.</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-bold text-ink transition hover:bg-orange-500">Book a consultation <ArrowRight className="size-4" /></BookButton>
               <a href={`tel:${site.phone.tel}`} className="inline-flex h-12 items-center gap-2 rounded-md border border-ink/20 px-6 font-semibold"><Phone className="size-4" /> {site.phone.display}</a>

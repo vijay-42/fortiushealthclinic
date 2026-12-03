@@ -48,7 +48,7 @@ export function Header() {
       {/* Top info bar */}
       <div className="hidden border-b border-line bg-block text-[0.8rem] text-ink lg:block">
         <div className="container-x flex h-10 items-center justify-between">
-          <p>Confidential men’s sexual health care · Richards Town &amp; HSR Layout, Bangalore</p>
+          <p>Confidential men’s sexual health care · Richards Town, Bangalore</p>
           <div className="flex items-center gap-6">
             <a href={`mailto:${site.emails[0]}`} className="transition hover:underline">{site.emails[0]}</a>
             <a href={`tel:${site.phone.tel}`} className="flex items-center gap-1.5 font-semibold text-ink transition hover:underline"><Phone className="size-3.5" /> {site.phone.display}</a>

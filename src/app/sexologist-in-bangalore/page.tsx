@@ -122,7 +122,7 @@ export default function SexologistInBangalorePage() {
               Trusted Sexologist <span className="text-ink">in Bangalore</span>
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted">
-              Confidential, personalised care from {doctor.name} — {doctor.credentials} — at Fortius Health Clinic, Richards Town &amp; HSR Layout.
+              Confidential, personalised care from {doctor.name} — {doctor.credentials} — at Fortius Health Clinic, Richards Town, Bangalore.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <BookButton className="inline-flex h-12 items-center gap-2 rounded-md bg-orange px-6 font-semibold text-ink transition hover:bg-orange-500">

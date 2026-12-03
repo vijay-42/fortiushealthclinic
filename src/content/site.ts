@@ -30,15 +30,6 @@ export const site = {
       map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.4839195603804!2d77.61713499999999!3d13.004826300000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16f64236502d%3A0xca19666e5e1f0184!2sFORTIUS%20HEALTH%20CLINIC!5e0!3m2!1sen!2sin!4v1673613034936!5m2!1sen!2sin",
       directions: "https://www.google.com/maps/search/?api=1&query=FORTIUS+HEALTH+CLINIC+Clarke+Road+Richards+Town+Bangalore",
     },
-    {
-      id: "hsr-layout",
-      name: "HSR Layout",
-      label: "Branch",
-      address: "Ground floor, No.133/1, 10th main, 14th cross, 6th sector, HSR layout, Bangalore - 560102",
-      phone: { display: "+91 96867 59649", tel: "+919686759649" },
-      map: "https://www.google.com/maps?q=133/1,+10th+Main,+14th+Cross,+6th+Sector,+HSR+Layout,+Bangalore+560102&output=embed",
-      directions: "https://www.google.com/maps/search/?api=1&query=133%2F1+10th+Main+14th+Cross+6th+Sector+HSR+Layout+Bangalore+560102",
-    },
   ],
   socials: [
     { name: "Facebook", href: "https://www.facebook.com/fortiushealthclinic" },
